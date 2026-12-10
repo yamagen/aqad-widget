@@ -1,0 +1,10 @@
+# Git ignore file for any project
+tmp/
+# Editor temporary files
+*.swp
+*.swo
+*~
+
+# OS-generated files
+.DS_Store
+Thumbs.db

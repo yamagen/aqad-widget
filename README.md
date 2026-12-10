@@ -1,0 +1,137 @@
+# AQAD/J Widget
+
+An embeddable widget for A Quiz A Day / Japanese (AQAD/J).
+
+Learn Japanese through short conversations, quizzes, and interesting notes.
+
+Display a Japanese quiz on your own website by adding a single line of HTML.
+
+Feel free to copy and paste the following code into your website.
+
+## Usage
+
+Insert the following line wherever you want the widget to appear on your webpage.
+
+### Today's Quiz
+
+```html
+<script src="https://yamagen.github.io/aqad-widget/aqad.js"></script>
+```
+
+Displays today's Japanese quiz based on Japan Standard Time (JST).
+
+### Random Quiz
+
+```html
+<script src="https://yamagen.github.io/aqad-widget/aqad.js" data-mode="random"></script>
+```
+
+Displays a randomly selected Japanese quiz each time the page is loaded.
+
+You can also use both widgets on the same webpage.
+
+## Learning Modes
+
+- **Browse** — Read a short conversation and its accompanying notes.
+- **Type** — Type the target expression in romaji. Your input is automatically converted into kana, and character-level feedback is provided. You can revise your answer until it is correct.
+- **Choice** — Select the appropriate expression from the available choices.
+
+Audio recordings are available in all modes. Listening is optional.
+
+## Pedagogical Principles
+
+### Vocabulary, Not Kanji
+
+The goal is not to memorize kanji, but to be able to read words and expressions written in kanji.
+
+Kanji knowledge develops through encounters with words and expressions in meaningful contexts.
+
+### Reading as a Means of Learning
+
+Reading is not the final stage of vocabulary learning. Reading is a means of vocabulary learning.
+
+Short conversations provide opportunities to encounter vocabulary, grammatical patterns, and expressions as they are actually used.
+
+### Underspecification of Meaning
+
+Complete understanding of a word is not a prerequisite for language use.
+
+Learners may proceed with a partially specified understanding of a word and gradually refine it through subsequent encounters.
+
+Knowing how a word is pronounced helps learners recognize it when they encounter it in spoken language.
+
+### Phonological Categorization through Kana
+
+The sounds encountered in spoken language exhibit considerable phonetic variation.
+
+By typing in romaji and receiving feedback in kana, learners practice representing these variable sounds through the relatively stable categories of the Japanese sound system.
+
+Romaji is an input method. Kana is the representation to be learned.
+
+### Incidental Learning by Design
+
+The target of a quiz does not have to be the target of learning.
+
+Learners may retain any part of the language they encounter, not necessarily the word being tested.
+
+The pedagogical intention belongs to the designer; the immediate task belongs to the learner.
+
+The aim is not to complete lexical knowledge before language use, but to enable further learning through language use.
+
+## Features
+
+- Today's quiz or a randomly selected quiz
+- Three learning modes: Browse, Type, and Choice
+- Short Japanese conversations
+- Ruby annotations for kanji outside the quiz spot
+- Romanized Japanese
+- English translations
+- Automatic romaji-to-kana conversion
+- Character-level feedback
+- Unlimited attempts
+- Randomized answer choices
+- MP3 audio recordings of conversations
+- Short explanatory readings
+- Responsive layout
+- CSS isolation using Shadow DOM
+- Automatic data updates
+
+## Demo
+
+https://yamagen.github.io/aqad-widget/
+
+## Requirements
+
+- A web browser with JavaScript enabled
+- A website that allows external JavaScript
+
+No API key, account registration, database, external JavaScript library, or server-side program is required.
+
+## Data Source
+
+A Quiz A Day / Japanese (AQAD/J).
+
+- Repository: https://github.com/yamagen/aqad-widget
+- JSON: https://yamagen.github.io/aqad-widget/aqad.json
+
+All learning modes are generated from a single JSON dataset.
+
+The dataset is independent of the presentation and quiz-generation mechanisms. New learning modes can therefore be developed without rewriting existing learning materials.
+
+No manual data updates are required on the host website.
+
+## Related Project
+
+An Expression A Day / Japanese (AEAD/J).
+
+- Repository: https://github.com/yamagen/aeadj
+- Widget: https://yamagen.github.io/aead-widget/
+- Search: https://aead-search.onrender.com/
+
+## Author
+
+Hilofumi Yamamoto
+
+## License
+
+MIT License (widget software).
