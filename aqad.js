@@ -6,6 +6,28 @@
   const mode = script.dataset.mode || "today";
   const dataURL = new URL("aqad.json", base);
 
+  const converterURL = new URL("js/rom2hil.js", base);
+
+  function loadConverter() {
+    if (typeof window.roman2hiragana === "function") {
+      return Promise.resolve();
+    }
+
+    if (!window.__aqadConverterPromise) {
+      window.__aqadConverterPromise = new Promise((resolve, reject) => {
+        const s = document.createElement("script");
+
+        s.src = converterURL.href;
+        s.onload = resolve;
+        s.onerror = reject;
+
+        document.head.append(s);
+      });
+    }
+
+    return window.__aqadConverterPromise;
+  }
+
   const host = document.createElement("div");
   script.after(host);
 
@@ -87,6 +109,53 @@
         color: #35669a;
         text-decoration: none;
       }
+
+.modes {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.modes button {
+  font-size: 0.85rem;
+  padding: 4px 12px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
+
+.quiz-input {
+  font: inherit;
+  width: 8em;
+  max-width: 100%;
+  border: 0;
+  border-bottom: 2px solid #888;
+  background: transparent;
+  color: inherit;
+}
+
+.feedback {
+  margin-top: 8px;
+  font-size: 1.1rem;
+  letter-spacing: 0.15em;
+}
+
+.fbred {
+  color: #c33;
+}
+
+.fbgreen {
+  color: #287d45;
+}
+
+.fbblue {
+  color: #35669a;
+}
+
+.ok {
+  color: #287d45;
+  font-weight: bold;
+}
+
     </style>
 
     <div class="card">
@@ -94,10 +163,15 @@
         <span class="number"></span>
         <span class="date"></span>
       </div>
+      <div class="modes">
+        <button class="browse-button">Browse</button>
+        <button class="type-button">Type</button>
+      </div>
 
       <div class="ja"></div>
       <div class="roman"></div>
       <div class="en"></div>
+      <div class="feedback" aria-live="polite"></div>
       <div class="notes"></div>
 
       <div class="footer">
@@ -166,6 +240,105 @@
     target.append(document.createTextNode(text.slice(pos)));
   }
 
+  function checkStrings(user, answer, target) {
+    const u = Array.from(user);
+    const a = Array.from(answer);
+
+    target.replaceChildren();
+
+    if (user === answer) {
+      const span = document.createElement("span");
+
+      span.className = "ok";
+      span.textContent = "OK!";
+      target.append(span);
+
+      return true;
+    }
+
+    const len = Math.max(u.length, a.length);
+
+    for (let i = 0; i < len; i++) {
+      const span = document.createElement("span");
+
+      if (u[i] !== undefined && u[i] === a[i]) {
+        span.className = "fbred";
+        span.textContent = "○";
+      } else if (u[i] !== undefined && a.includes(u[i])) {
+        span.className = "fbgreen";
+        span.textContent = "△";
+      } else {
+        span.className = "fbblue";
+        span.textContent = "□";
+      }
+
+      target.append(span);
+    }
+
+    return false;
+  }
+
+  async function renderType(entry) {
+    await loadConverter();
+
+    const ja = root.querySelector(".ja");
+    const roman = root.querySelector(".roman");
+    const notes = root.querySelector(".notes");
+    const feedback = root.querySelector(".feedback");
+
+    renderText(ja, entry["example-ja"]);
+
+    roman.hidden = true;
+    notes.hidden = true;
+    feedback.replaceChildren();
+
+    const spot = ja.querySelector(".spot");
+
+    if (!spot) {
+      feedback.textContent = "No quiz spot found.";
+      return;
+    }
+
+    const input = document.createElement("input");
+
+    input.type = "text";
+    input.className = "quiz-input";
+    input.autocomplete = "off";
+    input.autocapitalize = "off";
+    input.spellcheck = false;
+    input.placeholder = "romaji";
+
+    spot.replaceWith(input);
+
+    input.addEventListener("input", () => {
+      input.value = window.roman2hiragana(input.value, "H");
+      feedback.replaceChildren();
+    });
+
+    input.addEventListener("keydown", (event) => {
+      if (event.key !== "Enter" || event.isComposing) {
+        return;
+      }
+
+      event.preventDefault();
+
+      input.value = window.roman2hiragana(input.value, "H").replace(/n$/, "ん");
+
+      const correct = checkStrings(input.value, entry["kana-ja"], feedback);
+
+      if (correct) {
+        input.readOnly = true;
+
+        renderText(ja, entry["example-ja"]);
+
+        roman.hidden = false;
+        notes.hidden = false;
+      }
+    });
+
+    input.focus();
+  }
+
   function render(entry) {
     root.querySelector(".number").textContent = `AQAD/J No.${entry.number}`;
 
@@ -194,6 +367,18 @@
     } else {
       speaker.hidden = true;
     }
+
+    root.querySelector(".browse-button").addEventListener("click", () => {
+      renderText(root.querySelector(".ja"), entry["example-ja"]);
+
+      root.querySelector(".roman").hidden = false;
+      root.querySelector(".notes").hidden = false;
+      root.querySelector(".feedback").replaceChildren();
+    });
+
+    root.querySelector(".type-button").addEventListener("click", () => {
+      renderType(entry).catch(console.error);
+    });
   }
 
   fetch(dataURL)
