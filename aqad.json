@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026.12.12",
+    "date-history": [20261212],
+    "day": "Sat",
+    "number": 3,
+    "index": "nani",
+    "title": "What?",
+    "word-ja": "何",
+    "kana-ja": "なに",
+    "roman-ja": "nani",
+    "word-en": "what",
+    "example-ja": "A「これ、(知:し)ってる？」 B「*何*？」",
+    "example-roman": "A: Kore, shitteru? B: *Nani*?",
+    "example-en": "A: Do you know this? B: What?",
+    "example-mp3": "mp3/0003.mp3",
+    "distractors": ["誰", "何回"],
+    "notes-ja": "昨日の「何回も」の「何」は「なん」と読みましたが、今日の「何？」は「なに」と読みます。共通語では、この場合は普通「なん」とは言いませんが、方言によっては「なん？」とも言います。「何？」だけでは失礼になると思うかもしれませんが、やさしくゆっくり言えば、失礼な言い方にはなりません。ことばの丁寧さは、ことばの形だけで決まるものではないのです。",
+    "notes-en": "In yesterday's expression 何回も, 何 was read as nan, but in today's expression 何？, it is read as nani. In standard Japanese, nan is not normally used on its own in this situation, although it is used in some regional dialects. You might think that simply saying 何？ sounds rude, but saying it slowly and gently can make it sound perfectly friendly. Politeness is not determined by linguistic form alone."
+  },
+  {
     "date": "2026.12.11",
     "date-history": [20261211],
     "day": "Fri",
