@@ -331,6 +331,9 @@
     const input = document.createElement("input");
 
     input.type = "text";
+    input.inputMode = "latin";
+    input.lang = "en";
+    input.style.imeMode = "disabled";
     input.className = "quiz-input";
     input.autocomplete = "off";
     input.autocapitalize = "off";
@@ -338,7 +341,13 @@
     input.placeholder = "romaji";
 
     spot.textContent = "＿＿＿＿";
-    root.querySelector(".quiz").replaceChildren(input);
+    const hint = document.createElement("div");
+
+    hint.textContent = "Please turn off your Japanese IME.";
+    hint.style.fontSize = "0.85rem";
+    hint.style.color = "#666";
+
+    root.querySelector(".quiz").replaceChildren(hint, input);
 
     input.addEventListener("input", () => {
       input.value = window.roman2hiragana(input.value, "H");
