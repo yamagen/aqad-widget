@@ -30,6 +30,39 @@ Displays a randomly selected Japanese quiz each time the page is loaded.
 
 You can also use both widgets on the same webpage.
 
+### JLPT Level Filtering
+
+Use the optional `data-jlpt` attribute to restrict quizzes
+according to the JLPT kanji level.
+
+```html
+<script src="https://yamagen.github.io/aqad-widget/aqad.js" data-mode="random" data-jlpt="3"></script>
+```
+
+| Attribute       | Kanji levels included |
+| --------------- | --------------------- |
+| `data-jlpt="5"` | N5                    |
+| `data-jlpt="4"` | N5–N4                 |
+| `data-jlpt="3"` | N5–N3                 |
+| `data-jlpt="2"` | N5–N2                 |
+| `data-jlpt="1"` | N5–N1                 |
+| Omitted         | All quizzes           |
+
+The filter applies only to the kanji in `word-ja`,
+not to the entire conversation or explanatory notes.
+
+Entries without kanji or containing unclassified kanji
+are excluded when a JLPT level is specified.
+
+Kanji levels are automatically determined using
+`kanji-jlpt.json`. No manual level annotation is required
+in `aqad.json`.
+
+The kanji-level dictionary is loaded only when
+JLPT filtering is requested.
+
+These levels are approximate, not official JLPT classifications.
+
 ## Learning Modes
 
 - **Browse** — Read a short conversation and its accompanying notes.
@@ -81,6 +114,7 @@ The aim is not to complete lexical knowledge before language use, but to enable 
 ## Features
 
 - Today's quiz or a randomly selected quiz
+- Optional JLPT-based kanji filtering
 - Three learning modes: Browse, Type, and Choice
 - Short Japanese conversations
 - Ruby annotations for kanji outside the quiz spot
@@ -130,7 +164,7 @@ An Expression A Day / Japanese (AEAD/J).
 
 ## Author
 
-Hilofumi Yamamoto
+Hilofumi Yamamoto, Ph.D. (Institute of Science Tokyo)
 
 ## License
 
