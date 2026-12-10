@@ -44,14 +44,32 @@
     <section>
       <h2>Random Quiz</h2>
 
-      <!-- 
       <script src="./aqad.js" data-mode="random"></script>
-      -->
-      <script src="./aqad.js" data-mode="random" data-jlpt="3"></script>
 
       <p>Embed code:</p>
 
       <pre><code>&lt;script src="https://yamagen.github.io/aqad-widget/aqad.js" data-mode="random"&gt;&lt;/script&gt;</code></pre>
+    </section>
+
+    <section>
+      <h2>JLPT Level Filtering</h2>
+
+      <p>You can restrict the range of quizzes by specifying a JLPT kanji level using the data-jlpt attribute.</p>
+
+      <pre><code>&lt;script src="https://yamagen.github.io/aqad-widget/aqad.js" data-mode="random" data-jlpt="3"&gt;&lt;/script&gt;</code></pre>
+
+      <ul>
+        <li>data-jlpt="5": N5 kanji only</li>
+        <li>data-jlpt="4": N5–N4 kanji</li>
+        <li>data-jlpt="3": N5–N3 kanji</li>
+        <li>data-jlpt="2": N5–N2 kanji</li>
+        <li>data-jlpt="1": N5–N1 kanji</li>
+        <li>No data-jlpt attribute: all quizzes</li>
+      </ul>
+
+      <p>The filter applies only to the kanji in the target word or expression, not to the entire conversation or explanatory notes.</p>
+
+      <p>JLPT kanji levels are approximate and are not official JLPT classifications.</p>
     </section>
 
     <footer>
