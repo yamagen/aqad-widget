@@ -123,24 +123,34 @@
   border-radius: 4px;
 }
 
+.quiz {
+  margin-top: 16px;
+}
+
 .quiz-input {
-  font: inherit;
-  width: 8em;
-  max-width: 100%;
+  font-family: monospace;
+  font-size: 24px;
+  letter-spacing: 0;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 4px 0;
   border: 0;
-  border-bottom: 2px solid #888;
+  border-bottom: 1px solid #aaa;
   background: transparent;
   color: inherit;
 }
 
 .feedback {
-  margin-top: 8px;
-  font-size: 1.1rem;
-  letter-spacing: 0.15em;
+  font-family: monospace;
+  font-size: 24px;
+  letter-spacing: 0;
+  margin-top: 0;
 }
 
-.fbred {
-  color: #c33;
+.feedback span:not(.ok) {
+  display: inline-block;
+  width: 1em;
+  text-align: center;
 }
 
 .fbgreen {
@@ -171,6 +181,7 @@
       <div class="ja"></div>
       <div class="roman"></div>
       <div class="en"></div>
+      <div class="quiz"></div>
       <div class="feedback" aria-live="polite"></div>
       <div class="notes"></div>
 
@@ -243,20 +254,10 @@
   function checkStrings(user, answer, target) {
     const u = Array.from(user);
     const a = Array.from(answer);
+    const len = Math.max(u.length, a.length);
+    const correct = user === answer;
 
     target.replaceChildren();
-
-    if (user === answer) {
-      const span = document.createElement("span");
-
-      span.className = "ok";
-      span.textContent = "OK!";
-      target.append(span);
-
-      return true;
-    }
-
-    const len = Math.max(u.length, a.length);
 
     for (let i = 0; i < len; i++) {
       const span = document.createElement("span");
@@ -269,13 +270,21 @@
         span.textContent = "△";
       } else {
         span.className = "fbblue";
-        span.textContent = "□";
+        span.textContent = "×";
       }
 
       target.append(span);
     }
 
-    return false;
+    if (correct) {
+      const span = document.createElement("span");
+
+      span.className = "ok";
+      span.textContent = " OK!";
+      target.append(span);
+    }
+
+    return correct;
   }
 
   async function renderType(entry) {
@@ -308,7 +317,8 @@
     input.spellcheck = false;
     input.placeholder = "romaji";
 
-    spot.replaceWith(input);
+    spot.textContent = "＿＿＿＿";
+    root.querySelector(".quiz").replaceChildren(input);
 
     input.addEventListener("input", () => {
       input.value = window.roman2hiragana(input.value, "H");
@@ -373,6 +383,7 @@
 
       root.querySelector(".roman").hidden = false;
       root.querySelector(".notes").hidden = false;
+      root.querySelector(".quiz").replaceChildren();
       root.querySelector(".feedback").replaceChildren();
     });
 
