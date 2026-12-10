@@ -4,6 +4,8 @@
   const script = document.currentScript;
   const base = new URL(".", script.src);
   const mode = script.dataset.mode || "today";
+  const jlpt = Number(script.dataset.jlpt || 0);
+  const kanjiURL = new URL("kanji-jlpt.json", base);
   const dataURL = new URL("aqad.json", base);
 
   const converterURL = new URL("js/rom2hil.js", base);
@@ -225,6 +227,26 @@
     })
       .format(new Date())
       .replace(/\//g, ".");
+  }
+
+  async function filterJLPT(data) {
+    if (jlpt === 0) {
+      return data;
+    }
+
+    const response = await fetch(kanjiURL);
+
+    if (!response.ok) {
+      throw new Error(`HTTP ${response.status}`);
+    }
+
+    const kanji = await response.json();
+
+    return data.filter((entry) => {
+      const chars = Array.from(entry["word-ja"]).filter((c) => /\p{Script=Han}/u.test(c));
+
+      return chars.length > 0 && chars.every((c) => kanji[c] >= jlpt);
+    });
   }
 
   function selectEntry(data) {
@@ -514,6 +536,8 @@
 
       return response.json();
     })
+
+    .then(filterJLPT)
     .then((data) => {
       const entry = selectEntry(data);
 
