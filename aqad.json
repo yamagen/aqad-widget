@@ -10,12 +10,11 @@
     "kana-ja": "なんかいも",
     "roman-ja": "nankai mo",
     "word-en": "many times",
-    "example-ja-q": "A「やったことある？」 B「うん、____も」",
-    "example-roman-q": "A: Yatta koto aru? B: Un, ____ mo",
-    "example-ja": "A「やったことある？」 B「うん、何回も」",
-    "example-roman": "A: Yatta koto aru? B: Un, nankai mo",
+    "example-ja": "A「やったことある？」 B「うん、*何回も*」",
+    "example-roman": "A: Yatta koto aru? B: Un, *nankai mo*",
     "example-en": "A: Have you done it before? B: Yeah, many times",
     "example-mp3": "mp3/0002.mp3",
+    "distractors": ["何回か", "一回も"],
     "notes-ja": "何回やったか正確に覚えていなくても、「何回も」と言えばいいのです。「何回？」と聞くと回数を尋ねる質問になりますが、「も」をつけるだけで、たくさんの回数を表すことができます。便利ですね。",
     "notes-en": "You don't have to remember exactly how many times you've done something. Just say 何回も. While 何回？ means 'How many times?', simply adding も turns it into an expression meaning 'many times.' How convenient!"
   },
@@ -30,26 +29,11 @@
     "kana-ja": "にかいめ",
     "roman-ja": "nikaime",
     "word-en": "the second time",
-
-    "example-ja": "A「はじめて？」 B「いえ、二回目です」",
-    "example-roman": "A: Hajimete? B: Ie, nikaime desu",
+    "example-ja": "A「はじめて？」 B「いえ、*二回目*です」",
+    "example-roman": "A: Hajimete? B: Ie, *nikaime* desu",
     "example-en": "A: First time? B: No, it's my second time",
-
-    "type-quiz-ja-q": "A「はじめて？」 B「いえ、____です」",
-    "type-quiz-roman-q": "A: Hajimete? B: Ie, ____ desu",
-    "type-model-ja": "二回目",
-    "type-kana": "にかいめ",
-    "type-roman": "nikaime",
-    "type-model-en": "the second time",
-
-    "choice-quiz-ja-q": "A「はじめて？」 B「いえ、____です」",
-    "choice-quiz-roman-q": "A: Hajimete? B: Ie, ____ desu",
-    "choice-model-ja": ["二回目", "二回", "一階"],
-    "choice-kana": ["にかいめ", "にかい", "いっかい"],
-    "choice-roman": ["nikaime", "nikai", "ikkai"],
-    "choice-model-en": "the second time",
-
     "example-mp3": "mp3/0001.mp3",
+    "distractors": ["二回", "一階"],
     "notes-ja": "「二回」は twice という意味です。はしごのような形をした「目」は eye という意味ですが、「二回」に「目」をつけると the second time になります。おもしろいことに、the second floor を意味する「二階」も「二回」と同じ「にかい」です。これはなかなか便利です。一つの音形をもとに、三つの表現が使えるのですから。",
     "notes-en": "二回 means 'twice.' The ladder-like character 目 means 'eye,' but when you add it to 二回, you get 二回目, meaning 'the second time.' Interestingly, 二階, meaning 'the second floor,' is also read as にかい. How convenient! With just one basic sound pattern, you can express three different things."
   }
