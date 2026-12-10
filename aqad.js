@@ -161,6 +161,25 @@
   color: #35669a;
 }
 
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.choice-item {
+  font-size: 1.4rem;
+  padding: 6px 16px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  color: inherit;
+}
+
+.choice-item:disabled {
+  cursor: default;
+}
+
+
 .ok {
   color: #287d45;
   font-weight: bold;
@@ -176,6 +195,7 @@
       <div class="modes">
         <button class="browse-button">Browse</button>
         <button class="type-button">Type</button>
+        <button class="choice-button">Choice</button>
       </div>
 
       <div class="ja"></div>
@@ -349,6 +369,87 @@
     input.focus();
   }
 
+  function shuffle(array) {
+    const result = [...array];
+
+    for (let i = result.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+
+      [result[i], result[j]] = [result[j], result[i]];
+    }
+
+    return result;
+  }
+
+  function renderChoice(entry) {
+    const ja = root.querySelector(".ja");
+    const roman = root.querySelector(".roman");
+    const notes = root.querySelector(".notes");
+    const quiz = root.querySelector(".quiz");
+    const feedback = root.querySelector(".feedback");
+
+    renderText(ja, entry["example-ja"]);
+
+    roman.hidden = true;
+    notes.hidden = true;
+
+    quiz.replaceChildren();
+    feedback.replaceChildren();
+
+    const spot = ja.querySelector(".spot");
+
+    if (!spot) {
+      feedback.textContent = "No quiz spot found.";
+      return;
+    }
+
+    spot.textContent = "＿＿＿＿";
+
+    const answer = entry["word-ja"];
+
+    const choices = shuffle([answer, ...entry["distractors"]]);
+
+    const container = document.createElement("div");
+
+    container.className = "choices";
+
+    for (const word of choices) {
+      const button = document.createElement("button");
+
+      button.className = "choice-item";
+      button.textContent = word;
+
+      button.addEventListener("click", () => {
+        feedback.replaceChildren();
+
+        const span = document.createElement("span");
+
+        if (word === answer) {
+          span.className = "ok";
+          span.textContent = "○ OK!";
+
+          renderText(ja, entry["example-ja"]);
+
+          roman.hidden = false;
+          notes.hidden = false;
+
+          for (const b of container.querySelectorAll("button")) {
+            b.disabled = true;
+          }
+        } else {
+          span.className = "fbblue";
+          span.textContent = "×";
+        }
+
+        feedback.append(span);
+      });
+
+      container.append(button);
+    }
+
+    quiz.append(container);
+  }
+
   function render(entry) {
     root.querySelector(".number").textContent = `AQAD/J No.${entry.number}`;
 
@@ -389,6 +490,10 @@
 
     root.querySelector(".type-button").addEventListener("click", () => {
       renderType(entry).catch(console.error);
+    });
+
+    root.querySelector(".choice-button").addEventListener("click", () => {
+      renderChoice(entry);
     });
   }
 
