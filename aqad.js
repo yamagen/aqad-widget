@@ -56,12 +56,12 @@
         display: flex;
         justify-content: space-between;
         align-items: center;
-        font-size: 0.85rem;
+        font-size: 0.85em;
         color: #666;
       }
 
       .ja {
-        font-size: 1.4rem;
+        font-size: 1.2em;
         margin: 16px 0 8px;
         line-height: 2;
       }
@@ -71,12 +71,12 @@
       }
 
       .roman {
-        font-size: 0.95rem;
+        font-size: 0.95em;
         color: #666;
       }
 
       .en {
-        font-size: 1rem;
+        font-size: 1em;
         margin-top: 8px;
       }
 
@@ -84,7 +84,7 @@
         border-top: 1px solid #ddd;
         margin-top: 16px;
         padding-top: 12px;
-        font-size: 0.95rem;
+        font-size: 0.95em;
       }
 
       .footer {
@@ -92,7 +92,7 @@
         justify-content: space-between;
         align-items: center;
         margin-top: 16px;
-        font-size: 0.85rem;
+        font-size: 0.85em;
       }
 
       ruby rt {
@@ -106,7 +106,7 @@
 
       button {
         cursor: pointer;
-        font-size: 1.2rem;
+        font-size: 1.2em;
         border: 0;
         background: transparent;
       }
@@ -123,7 +123,7 @@
 }
 
 .modes button {
-  font-size: 0.85rem;
+  font-size: 0.85em;
   padding: 4px 12px;
   border: 1px solid #aaa;
   border-radius: 4px;
@@ -135,22 +135,27 @@
 
 .quiz-input {
   font-family: monospace;
-  font-size: 24px;
+  font-size: 1.5em;
   letter-spacing: 0;
   width: 100%;
   box-sizing: border-box;
-  padding: 4px 0;
+  padding: 4px 8px;
   border: 0;
   border-bottom: 1px solid #aaa;
   background: transparent;
   color: inherit;
 }
 
+.quiz-input::placeholder {
+  font-size: 0.8em;
+}
+
 .feedback {
   font-family: monospace;
-  font-size: 24px;
+  font-size: 1.5em;
   letter-spacing: 0;
   margin-top: 0;
+  padding: 0 8px;
 }
 
 .feedback span:not(.ok) {
@@ -174,7 +179,7 @@
 }
 
 .choice-item {
-  font-size: 1.4rem;
+  font-size: 1.0em;
   padding: 6px 16px;
   border: 1px solid #aaa;
   border-radius: 4px;
@@ -184,7 +189,6 @@
 .choice-item:disabled {
   cursor: default;
 }
-
 
 .ok {
   color: #287d45;
