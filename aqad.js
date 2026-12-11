@@ -365,7 +365,7 @@
     input.autocomplete = "off";
     input.autocapitalize = "off";
     input.spellcheck = false;
-    input.placeholder = "romaji";
+    input.placeholder = "Type in romaji and press Enter";
 
     spot.textContent = "＿＿＿＿";
     const hint = document.createElement("div");
