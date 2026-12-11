@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026.12.13",
+    "date-history": [20261213],
+    "day": "Sun",
+    "number": 4,
+    "index": "shiranai",
+    "title": "I Don't Know",
+    "word-ja": "知らない",
+    "kana-ja": "しらない",
+    "roman-ja": "shiranai",
+    "word-en": "I don't know",
+    "example-ja": "A「これ、知ってる？」 B「ううん、*知らない*」",
+    "example-roman": "A: Kore, shitteru? B: Uun, *shiranai*",
+    "example-en": "A: Do you know this? B: No, I don't",
+    "example-mp3": "mp3/0004.mp3",
+    "distractors": ["知っていない", "知る"],
+    "notes-ja": "「知ってる？」と聞かれたら、「知っていない」ではなく「知らない」と答えます。「知っていない」という形も文法的には可能ですが、このような形は使いません。質問の形をもとに否定形を作るのではなく、質問と答えを組み合わせて覚えておくと便利です。",
+    "notes-en": "When someone asks you if you know something, the natural negative response is shiranai, not shitte inai. Although shitte inai is grammatically possible, it is not normally used in this kind of everyday conversation. Rather than forming a negative mechanically from the verb in the question, it is useful to learn the question and its response as a pair."
+  },
+  {
     "date": "2026.12.12",
     "date-history": [20261212],
     "day": "Sat",
