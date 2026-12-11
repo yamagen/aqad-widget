@@ -66,6 +66,10 @@
         line-height: 2;
       }
 
+      .ja, .roman, .en {
+        white-space: pre-line;
+      }
+
       .roman {
         font-size: 0.95rem;
         color: #666;
@@ -260,6 +264,7 @@
   }
 
   function renderText(target, text) {
+    text = text.replace(/\s+([A-Z])(?=「|:)/g, "\n$1");
     const pattern = /\(([^():]+):([^()]+)\)|\*([^*]+)\*/g;
 
     let pos = 0;
@@ -490,7 +495,7 @@
 
     renderText(root.querySelector(".roman"), entry["example-roman"]);
 
-    root.querySelector(".en").textContent = entry["example-en"];
+    root.querySelector(".en").textContent = entry["example-en"].replace(/\s+([A-Z])(?=:)/g, "\n$1");
 
     root.querySelector(".notes").textContent = entry["notes-en"];
 
