@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026.12.14",
+    "date-history": [20261214],
+    "day": "Mon",
+    "number": 5,
+    "index": "ikanai",
+    "title": "I'm Not Going",
+    "word-ja": "行かない",
+    "kana-ja": "いかない",
+    "roman-ja": "ikanai",
+    "word-en": "I'm not going",
+    "example-ja": "A「ねえ、これ、(行:い)く？」 B「ううん、*行かない*」",
+    "example-roman": "A: Nee, kore, iku? B: Uun, *ikanai*",
+    "example-en": "A: Hey, are you going to this? B: No, I'm not",
+    "example-mp3": "mp3/0005.mp3",
+    "distractors": ["行く", "行きます"],
+    "notes-ja": "「これ、行く？」の「これ」は、場所を指しているとは限りません。スマートフォンに表示されたイベントの案内などを指すこともできます。「これ」が何を指しているのかは、会話が進むにつれてわかることもあります。また、それが何なのかを正確に知らなくても、日付などの情報だけで答えられることもあります。すべてを理解してからでなければ会話ができない、というわけではないのです。",
+    "notes-en": "In 'Kore, iku?', kore does not necessarily refer to a place. It may refer to an event advertised on a smartphone screen, for example. What kore refers to may become clear as the conversation progresses. You may even be able to respond based on information such as the date, without knowing exactly what the event is. You do not have to understand everything before you can participate in a conversation."
+  },
+  {
     "date": "2026.12.13",
     "date-history": [20261213],
     "day": "Sun",
