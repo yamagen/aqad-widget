@@ -15,7 +15,18 @@ B="$3"
 
 mkdir -p "$BASE/mp3"
 
+#ffmpeg -i "$A" -i "$B" \
+#     -filter_complex \
+#     "[1:a]volume=3dB,adelay=500:all=1[b];[0:a][b]concat=n=2:v=0:a=1[out]" \
+#     -map "[out]" "$BASE/mp3/$NUMBER.mp3"
+
 ffmpeg -i "$A" -i "$B" \
     -filter_complex \
-    "[1:a]adelay=500:all=1[b];[0:a][b]concat=n=2:v=0:a=1[out]" \
-    -map "[out]" "$BASE/mp3/$NUMBER.mp3"
+    "[0:a]loudnorm=I=-18:TP=-1.5:LRA=7[a]; \
+     [1:a]loudnorm=I=-18:TP=-1.5:LRA=7,adelay=500:all=1[b]; \
+     [a][b]concat=n=2:v=0:a=1[out]" \
+    -map "[out]" -ar 48000 "$BASE/mp3/$NUMBER.mp3"
+
+
+
+

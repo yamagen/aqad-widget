@@ -111,6 +111,19 @@ The pedagogical intention belongs to the designer; the immediate task belongs to
 
 The aim is not to complete lexical knowledge before language use, but to enable further learning through language use.
 
+### The Right to Learn Privately
+
+Learners should be able to study, make mistakes, repeat exercises,
+and make progress without being observed, even by their teachers.
+
+Just as learners can study quietly on their own in a library,
+they should be able to learn privately in a digital environment.
+
+Learning history belongs to the learner, not to the provider
+of the learning materials.
+
+Supporting learning does not require monitoring learners.
+
 ## Features
 
 - Today's quiz or a randomly selected quiz
@@ -143,7 +156,7 @@ No API key, account registration, database, external JavaScript library, or serv
 
 ## Data Source
 
-A Quiz A Day / Japanese (AQAD/J).
+### A Quiz A Day / Japanese (AQAD/J).
 
 - Repository: https://github.com/yamagen/aqad-widget
 - JSON: https://yamagen.github.io/aqad-widget/aqad.json
@@ -153,6 +166,22 @@ All learning modes are generated from a single JSON dataset.
 The dataset is independent of the presentation and quiz-generation mechanisms. New learning modes can therefore be developed without rewriting existing learning materials.
 
 No manual data updates are required on the host website.
+
+### Kanji JLPT Level Data
+
+- kanji-jlpt.json uses the non-null jlpt_new values from David Gouveia's Kanji Data (https://github.com/davidluzgouveia/kanji-data/blob/00fd7079c3890f430759536f91aa5e854ec0ca4f/kanji.json), which credits Jonathan Waller's JLPT Resources for the level estimates.
+
+### Audio
+
+Local audio synthesis for AQAD/J is being developed using
+[VOICEVOX CORE](https://github.com/VOICEVOX/voicevox_core)
+and [AivisSpeech](https://aivis-project.com/).
+
+### Acknowledgments
+
+We gratefully acknowledge the developers of VOICEVOX CORE
+and AivisSpeech, as well as the creators of their voice models,
+for making speech synthesis technology accessible to the public.
 
 ## Related Project
 
