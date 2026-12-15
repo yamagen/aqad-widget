@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026.12.15",
+    "date-history": [20261215],
+    "day": "Tue",
+    "number": 6,
+    "index": "kuru",
+    "title": "Are You Coming?",
+    "word-ja": "来る",
+    "kana-ja": "くる",
+    "roman-ja": "kuru",
+    "word-en": "come",
+    "example-ja": "A「ねえ、つぎの(日曜日:にちようび)、うち、*来る*？」 B「うん、(行:い)く(行:い)く！」",
+    "example-roman": "A: Nee, tsugi no nichiyoobi, uchi, *kuru*? B: Un, iku iku!",
+    "example-en": "A: Hey, wanna come over next Sunday? B: Yeah, definitely!",
+    "example-mp3": "mp3/0006.mp3",
+    "distractors": ["行く", "帰る"],
+    "notes-ja": "Aは「来る？」と聞いていますが、Bは「行く」と答えています。同じ移動でも、話し手の視点によって使う動詞が変わります。また、「行く行く！」のように同じ語を繰り返すことで、積極的な気持ちを表すことができます",
+    "notes-en": "A uses kuru (come), while B uses iku (go). The same movement can be expressed using different verbs depending on the speaker's perspective. Repeating iku, as in 'Iku iku!', can express eagerness"
+  },
+  {
     "date": "2026.12.14",
     "date-history": [20261214],
     "day": "Mon",
