@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026.12.16",
+    "date-history": [20261216],
+    "day": "Wed",
+    "number": 7,
+    "index": "misete",
+    "title": "Let Me See!",
+    "word-ja": "見せて",
+    "kana-ja": "みせて",
+    "roman-ja": "misete",
+    "word-en": "Let me see",
+    "example-ja": "A「おにぎり、(買:か)って(来:き)たよ」 B「どれどれ、*見せて*！」",
+    "example-roman": "A: Onigiri, katte kita yo. B: Dore dore, *misete*!",
+    "example-en": "A: I got some rice balls. B: Ooh, let me see!",
+    "example-mp3": "mp3/0007.mp3",
+    "distractors": ["見て", "見えて"],
+    "notes-ja": "「見て」は相手に見ることを求める表現ですが、「見せて」は自分が見られるようにしてほしいという表現です。「どれどれ」は、相手の発言を受けて、何かを見たり確かめたりしようとするときに使われる表現です",
+    "notes-en": "Mite asks the other person to look at something, whereas misete asks the other person to let the speaker see something. Dore dore is an immediate reaction expressing interest and readiness to look at or examine something"
+  },
+  {
     "date": "2026.12.15",
     "date-history": [20261215],
     "day": "Tue",
