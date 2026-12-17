@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026.12.17",
+    "date-history": [20261217],
+    "day": "Thu",
+    "number": 8,
+    "index": "kattekiteyo",
+    "title": "Can You Get This for Me?",
+    "word-ja": "買って来てよ",
+    "kana-ja": "かってきてよ",
+    "roman-ja": "katte kite yo",
+    "word-en": "Get this for me",
+    "example-ja": "A「(駅:えき)に(行:い)くけど」 B「じゃ、これ、*買って来てよ*！」",
+    "example-roman": "A: Eki ni iku kedo. B: Ja, kore, *katte kite yo*!",
+    "example-en": "A: I'm going to the station. B: In that case, can you get this for me?",
+    "example-mp3": "mp3/0008.mp3",
+    "distractors": ["買って行ってよ", "買って帰ったよ"],
+    "notes-ja": "Aの「けど」は、必ずしも反対の内容が続くことを意味するわけではありません。相手が何かを言う余地を残しています。Bは「じゃ」でその発言を受け、自分の要求を伝えています",
+    "notes-en": "Kedo does not necessarily indicate that a contrasting statement will follow. Here, it leaves room for the other person to respond. B uses ja to take up A's statement and make a request"
+  },
+  {
     "date": "2026.12.16",
     "date-history": [20261216],
     "day": "Wed",
