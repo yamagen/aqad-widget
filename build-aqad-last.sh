@@ -20,6 +20,10 @@ out=$(printf "AQAD-%03d-%03d" "$first" "$last")
 
 echo "Building ${out}.html"
 
+cover_png=$(mktemp)
+trap 'rm -f "$cover_png"' EXIT
+base64 -w0 images/aqadSticker01.png >"$cover_png"
+
 jq --argjson first "$first" --argjson last "$last" '
   [
     .[]
@@ -28,7 +32,7 @@ jq --argjson first "$first" --argjson last "$last" '
     | select((.number | tonumber) >= $first and (.number | tonumber) <= $last)
   ]
   | sort_by(.number | tonumber)
-' aqad.json | jq -r -f aqad-book-html-license.jq >"build/${out}.html"
+' aqad.json | jq -r --rawfile cover_png "$cover_png" -f aqad-book-html-license.jq >"build/${out}.html"
 
 echo "Building ${out}.pdf"
 

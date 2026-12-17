@@ -120,6 +120,19 @@ body {
   break-after: page;
 }
 
+.cover {
+  text-align: center;
+  align-items: center;
+}
+
+.cover .sticker {
+  display: block;
+  width: 90mm;
+  max-width: 100%;
+  height: auto;
+  margin: 8mm auto 4mm;
+}
+
 .cover h1 {
   font-size: 28pt;
   line-height: 1.2;
@@ -313,6 +326,7 @@ def cover($items):
   "<h1>A Quiz A Day</h1>\n" +
   "<p class=\"subtitle\">AQAD PDF Book</p>\n" +
   "<p class=\"range\">" + range_text($items) + "</p>\n" +
+  "<img class=\"sticker\" src=\"" + (if ($ARGS.named.cover_png // "") != "" then "data:image/png;base64," + ($ARGS.named.cover_png | gsub("\\s"; "")) else "../images/aqadSticker01.png" end) + "\" alt=\"AQAD/J mascot\">\n" +
   "<p class=\"author\">" + (author | htmlesc) + "</p>\n" +
   "</section>\n";
 
