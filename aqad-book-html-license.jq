@@ -338,6 +338,7 @@ def colophon($items):
   "<dt>Author</dt><dd>" + (author | htmlesc) + "</dd>\n" +
   "<dt>Range</dt><dd>" + range_text($items) + "</dd>\n" +
   "<dt>Source</dt><dd>Generated from AQAD JSON data.</dd>\n" +
+  "<dt>License</dt><dd>Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)<br>https://creativecommons.org/licenses/by-sa/4.0/</dd>\n" +
   "</dl>\n" +
   "</section>\n";
 
