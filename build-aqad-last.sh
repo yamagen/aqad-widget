@@ -41,5 +41,8 @@ npx --offline @vivliostyle/cli build "build/${out}.html" \
   -o "build/${out}.pdf" \
   --timeout 900
 
+cp "build/${out}.pdf" AQAD-latest.pdf
+
 echo "Done: build/${out}.html"
 echo "Done: build/${out}.pdf"
+echo "Done: AQAD-latest.pdf"
