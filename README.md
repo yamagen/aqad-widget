@@ -1,5 +1,13 @@
 # AQAD/J Widget
 
+<img src="images/aqadSticker01.png" alt="AQAD/J mascot" width="100" align="right">
+
+[![Code: MIT](https://img.shields.io/badge/Code-MIT-green.svg)](LICENSE)
+[![Materials: CC BY-SA 4.0](https://img.shields.io/badge/Materials-CC%20BY--SA%204.0-blue.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+[![Data: JSON](https://img.shields.io/badge/Data-JSON-lightgrey.svg)](aqad.json)
+[![Build: jq](https://img.shields.io/badge/Build-jq-purple.svg)](https://jqlang.org/)
+[![PDF: Vivliostyle](https://img.shields.io/badge/PDF-Vivliostyle-orange.svg)](https://vivliostyle.org/)
+
 An embeddable widget for A Quiz A Day / Japanese (AQAD/J).
 
 Learn Japanese through short conversations, quizzes, and interesting notes.
