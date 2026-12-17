@@ -183,6 +183,41 @@ We gratefully acknowledge the developers of VOICEVOX CORE
 and AivisSpeech, as well as the creators of their voice models,
 for making speech synthesis technology accessible to the public.
 
+## Book Generation
+
+AQAD/J is also available in book form. The HTML and PDF books
+are generated directly from `aqad.json`.
+
+### Requirements
+
+- Bash and GNU coreutils
+- jq
+- Node.js and npm
+- Vivliostyle CLI (installed or available in the local npm cache)
+
+### Build
+
+```bash
+./build-aqad-last.sh
+```
+
+The script generates the latest volume in the `build/` directory.
+Each volume contains up to 100 entries in ascending numerical order,
+formatted in B5 size with an illustrated cover and a colophon.
+
+For example, the first complete volume is generated as:
+
+- `build/AQAD-001-100.html`
+- `build/AQAD-001-100.pdf`
+
+The books are designed for reading Japanese through short conversations,
+rather than memorizing individual kanji.
+
+The books contain no audio links or playback controls and are independent
+of online audio services. Audio resources are maintained separately.
+The HTML and PDF books are intended for long-term preservation and
+distribution through Zenodo.
+
 ## Related Project
 
 An Expression A Day / Japanese (AEAD/J).
@@ -197,4 +232,17 @@ Hilofumi Yamamoto, Ph.D. (Institute of Science Tokyo)
 
 ## License
 
-MIT License (widget software).
+### Software
+
+The original source code and build scripts are licensed under the
+MIT License. See [LICENSE](LICENSE).
+
+### Educational Materials
+
+The original AQAD/J dataset, audio recordings, illustrations, and
+generated HTML and PDF books are licensed under the
+[Creative Commons Attribution-ShareAlike 4.0 International License
+(CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
+
+Third-party code, data, and materials remain subject to their respective
+licenses and applicable terms.
