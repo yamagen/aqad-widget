@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026.12.18",
+    "date-history": [20261218],
+    "day": "Fri",
+    "number": 9,
+    "index": "kaimono",
+    "title": "Just Going Shopping",
+    "word-ja": "買い物",
+    "kana-ja": "かいもの",
+    "roman-ja": "kaimono",
+    "word-en": "shopping",
+    "example-ja": "A「どこ、(行:い)くの？」 B「ちょっと、*買い物*！」",
+    "example-roman": "A: Doko, iku no? B: Chotto, *kaimono*!",
+    "example-en": "A: Where are you going? B: Just going shopping!",
+    "example-mp3": "mp3/0009.mp3",
+    "distractors": ["買い方", "買った物"],
+    "notes-ja": "「どこ、行くの？」は場所を尋ねる表現ですが、Bは場所ではなく目的を答えています。質問で求められた情報をそのまま答えなくても、会話は成立します。また、「ちょっと」は、外出の目的を軽く伝える働きをしています。",
+    "notes-en": "Although A asks where B is going, B responds with the purpose rather than the destination. A conversation can proceed without providing exactly the information requested. Chotto presents the outing as something casual or minor."
+  },
+  {
     "date": "2026.12.17",
     "date-history": [20261217],
     "day": "Thu",
