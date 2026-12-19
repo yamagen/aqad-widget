@@ -291,7 +291,7 @@
         const span = document.createElement("span");
 
         span.className = "spot";
-        span.textContent = match[3];
+        renderText(span, match[3]);
 
         target.append(span);
       }
@@ -445,7 +445,7 @@
 
     spot.textContent = "＿＿＿＿";
 
-    const answer = entry["word-ja"];
+    const answer = entry["example-ja"].match(/\*([^*]+)\*/)?.[1] ?? entry["word-ja"];
 
     const choices = shuffle([answer, ...entry["distractors"]]);
 
@@ -457,7 +457,7 @@
       const button = document.createElement("button");
 
       button.className = "choice-item";
-      button.textContent = word;
+      renderText(button, word);
 
       button.addEventListener("click", () => {
         feedback.replaceChildren();

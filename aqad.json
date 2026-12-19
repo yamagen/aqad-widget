@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026.12.19",
+    "date-history": [20261219],
+    "day": "Sat",
+    "number": 10,
+    "index": "oishiimono",
+    "title": "Something Tasty, Please",
+    "word-ja": "おいしい物",
+    "kana-ja": "おいしいもの",
+    "roman-ja": "oishii mono",
+    "word-en": "something tasty",
+    "example-ja": "A「(何:なに)、(買:か)ってこようか？」 B「(何:なに)か、*おいしい(物:もの)*、お(願:ねが)い」",
+    "example-roman": "A: Nani, katte koyoo ka? B: Nanika *oishii mono*, onegai",
+    "example-en": "A: What shall I get you? B: Something tasty, please",
+    "example-mp3": "mp3/0010.mp3",
+    "distractors": ["おいしいこと", "おいしい方"],
+    "notes-ja": "Aは具体的な品物を尋ねていますが、Bは「おいしい」という選択条件だけを提示し、品物の選択をAに委ねています。また、「お願い」の前には「買ってきて」などの具体的な行為を表す表現がありません。それまでのやり取りによって、何をお願いしているのかが理解できるからです",
+    "notes-en": "Although A asks what to buy, B provides only a selection criterion, leaving the choice of the actual item to A. Moreover, onegai is used without explicitly stating the requested action, such as buying and bringing something back. The action is understood from the preceding interaction"
+  },
+  {
     "date": "2026.12.18",
     "date-history": [20261218],
     "day": "Fri",
