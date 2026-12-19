@@ -15,8 +15,8 @@
     "example-en": "A: What shall I get you? B: Something tasty, please",
     "example-mp3": "mp3/0010.mp3",
     "distractors": ["おいしいこと", "おいしい(方:ほう)"],
-    "notes-ja": "Aは具体的な品物を尋ねていますが、Bは「おいしい」という選択条件だけを提示し、品物の選択をAに委ねています。また、「お願い」の前には「買ってきて」などの具体的な行為を表す表現がありません。それまでのやり取りによって、何をお願いしているのかが理解できるからです",
-    "notes-en": "Although A asks what to buy, B provides only a selection criterion, leaving the choice of the actual item to A. Moreover, onegai is used without explicitly stating the requested action, such as buying and bringing something back. The action is understood from the preceding interaction"
+    "notes-ja": "Aは具体的な品物を尋ねていますが、Bは「おいしい」という選択条件だけを提示し、品物の選択をAに委ねています。また、「お願い」の前には「買ってきて」などの具体的な行為を表す表現がありません。それまでのやり取りによって、何をお願いしているのかが理解できるからです。日本語の文も英語の文も「何か、おいしい物、お願い」には動詞がありません。こういう文があってもよいのです。使われていることが理解できれば、文として成立します。",
+    "notes-en": "Although A asks what to buy, B provides only a selection criterion, leaving the choice of the actual item to A. Moreover, onegai is used without explicitly stating the requested action, such as buying and bringing something back. The action is understood from the preceding interaction. In both Japanese and English, the phrase 'Nanika, oishii mono, onegai' does not contain a verb. Such sentences are acceptable as long as the intended meaning is understood."
   },
   {
     "date": "2026.12.18",

@@ -178,7 +178,7 @@ body {
 
 .colophon dl {
   display: grid;
-  grid-template-columns: 32mm 1fr;
+  grid-template-columns: 16mm 1fr;
   gap: 0.35em 1em;
 }
 
