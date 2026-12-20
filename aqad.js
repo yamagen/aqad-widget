@@ -258,6 +258,13 @@
   }
 
   function selectEntry(data) {
+    const debug = new URLSearchParams(location.search).get("debug");
+
+    if (debug !== null) {
+      const entry = data.find((entry) => entry.number === Number(debug));
+      if (entry) return entry;
+    }
+
     if (mode === "random") {
       return data[Math.floor(Math.random() * data.length)];
     }
