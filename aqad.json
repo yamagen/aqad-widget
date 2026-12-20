@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026.12.21",
+    "date-history": [20261221],
+    "day": "Mon",
+    "number": 12,
+    "index": "mae",
+    "title": "In Front of the Computer",
+    "word-ja": "(前:まえ)",
+    "kana-ja": "まえ",
+    "roman-ja": "mae",
+    "word-en": "in front of",
+    "example-ja": "A「ねえ、(本:ほん)、どこ？」 B「(パソコン:ぱそこん)の*(前:まえ)*にあるよ」",
+    "example-roman": "A: Nee, hon, doko? B: Pasokon no *mae* ni aru yo",
+    "example-en": "A: Hey, where's the book? B: It's in front of the computer",
+    "example-mp3": "mp3/0012.mp3",
+    "distractors": ["(後:うし)ろ", "(横:よこ)"],
+    "notes-ja": "「前」は、ここでは時間ではなく空間的な位置を表しています。「パソコンの前」のように、ある物を基準として位置を表すことができます。また、Aの「本、どこ？」には助詞も動詞もありませんが、何について何を尋ねているのかは十分に理解できます。一方、Bは「本」を繰り返さず、場所と存在を表す「パソコンの前にあるよ」で答えています。日常の会話では、すでに共有されている情報を改めて言語化する必要はありません。",
+    "notes-en": "Mae here refers to a spatial position rather than a point in time. An object can serve as a reference point for locating another object, as in pasokon no mae. A's question, hon, doko?, contains neither a particle nor a verb, yet its intended meaning is clear. B does not repeat hon but responds with pasokon no mae ni aru yo, specifying the location of the book. In everyday conversation, information that is already shared does not need to be verbalized again."
+  },
+  {
     "date": "2026.12.20",
     "date-history": [20261220],
     "day": "Sun",
