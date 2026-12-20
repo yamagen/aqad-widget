@@ -459,8 +459,16 @@
       button.className = "choice-item";
       renderText(button, word);
 
+      for (const rt of button.querySelectorAll("rt")) {
+        rt.style.display = "none";
+      }
+
       button.addEventListener("click", () => {
         feedback.replaceChildren();
+
+        for (const rt of container.querySelectorAll("rt")) {
+          rt.style.display = "";
+        }
 
         const span = document.createElement("span");
 
