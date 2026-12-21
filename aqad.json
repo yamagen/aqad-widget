@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026.12.22",
+    "date-history": [20261222],
+    "day": "Tue",
+    "number": 13,
+    "index": "hontou",
+    "title": "Oh, Really?",
+    "word-ja": "(本当:ほんとう)",
+    "kana-ja": "ほんとう",
+    "roman-ja": "hontou",
+    "word-en": "really",
+    "example-ja": "A「これ、(今:いま)から150(年前:ねんまえ)の(ワイン:わいん)」 B「え、*(本当:ほんとう)*？」",
+    "example-roman": "A: Kore, ima kara hyaku gojuu nenmae no wain. B: E, *hontou*?",
+    "example-en": "A: This wine is from 150 years ago. B: Oh, really?",
+    "example-mp3": "mp3/0013.mp3",
+    "distractors": ["(本来:ほんらい)", "(本物:ほんもの)"],
+    "notes-ja": "「本当？」は、相手の発話を受けて驚きを表出したり、その内容が事実であるかを確認したりするときに使われます。例文では、まず「え」で驚きを表出し、それに続く「本当？」で相手に確認を求めています。日常の会話では「ほんとう」の最後の長母音が短くなり、「ほんと」と聞こえることもよくあります。また、文字では「ほんと」や「ホント」と書かれることもあります。これらは同じ語の音声上、表記上の変異です。",
+    "notes-en": "Hontou? is used in response to another person's utterance to express surprise or to seek confirmation. In the example, B first expresses surprise with e and then seeks confirmation with hontou? In everyday conversation, the final long vowel is often shortened, so hontou may be heard as honto. In writing, it may also appear as ほんと or ホント. These are phonetic and orthographic variants of the same word."
+  },
+  {
     "date": "2026.12.21",
     "date-history": [20261221],
     "day": "Mon",
