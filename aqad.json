@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026.12.23",
+    "date-history": [20261223],
+    "day": "Wed",
+    "number": 14,
+    "index": "honmonoda",
+    "title": "It's the Real Thing!",
+    "word-ja": "(本物:ほんもの)だ",
+    "kana-ja": "ほんものだ",
+    "roman-ja": "honmono da",
+    "word-en": "It's the real thing",
+    "example-ja": "A「あ、*(本物:ほんもの)だ*。(味:あじ)が(違:ちが)う」 B「え、わかるの？」",
+    "example-roman": "A: Ah, *honmono da*. Aji ga chigau. B: E, wakaru no?",
+    "example-en": "A: Oh, it's the real thing. It tastes different. B: Really? You can tell?",
+    "example-mp3": "mp3/0014.mp3",
+    "distractors": ["(本当:ほんとう)だ", "(偽物:にせもの)だ"],
+    "notes-ja": "「本物」は、偽物や模造品ではないものを指します。No.13の「本当」が情報や発言の真偽に関わるのに対し、「本物」は物などの真正性に関わります。例文では、Aはまず「あ」で気づきを表出し、「本物だ」で判断を表出した後、「味が違う」でその判断の根拠を示しています。一方、Bの「わかるの？」は、味によって本物かどうかを識別できるのかを尋ねています。何をどのように識別するのかは明示されていませんが、それまでのやり取りによって理解できます。",
+    "notes-en": "Honmono refers to something genuine rather than a fake or an imitation. While hontou in No.13 concerns the truth of information or a statement, honmono concerns the authenticity of something. In the example, A first expresses a realization with ah, then expresses a judgment with honmono da, and subsequently provides the basis for that judgment with aji ga chigau. B's wakaru no? asks whether A can distinguish the genuine article by its taste. Neither what is being distinguished nor how it is being distinguished is explicitly stated in B's utterance, but both are understood from the preceding interaction."
+  },
+  {
     "date": "2026.12.22",
     "date-history": [20261222],
     "day": "Tue",

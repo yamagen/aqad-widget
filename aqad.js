@@ -561,7 +561,7 @@
       return response.json();
     })
 
-    .then(filterJLPT)
+    .then((data) => (new URLSearchParams(location.search).has("debug") ? data : filterJLPT(data)))
     .then((data) => {
       const entry = selectEntry(data);
 
