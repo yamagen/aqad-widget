@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026.12.24",
+    "date-history": [20261224],
+    "day": "Thu",
+    "number": 15,
+    "index": "honnori",
+    "title": "It's Slightly Sweet",
+    "word-ja": "ほんのり",
+    "kana-ja": "ほんのり",
+    "roman-ja": "honnori",
+    "word-en": "slightly; subtly",
+    "example-ja": "A「これ、どんな(味:あじ)？」 B「*ほんのり*(甘:あま)いよ」",
+    "example-roman": "A: Kore, donna aji? B: *Honnori* amai yo",
+    "example-en": "A: What does this taste like? B: It's slightly sweet",
+    "example-mp3": "mp3/0015.mp3",
+    "distractors": ["かなり", "すっきり"],
+    "notes-ja": "「ほんのり」は、味や香り、色、温かさなどがかすかに感じられることを表します。「少し」が程度の小ささを表すのに対し、「ほんのり」は感覚的な印象を伴います。「ほんのり甘い」「ほんのり香る」「ほんのり赤い」などの表現があります。例文では、Aは「これ、どんな味？」と尋ねていますが、何を指しているのかはその場の状況によって理解できます。Bも対象を明示することなく、感じられた味を直接表現しています。",
+    "notes-en": "Honnori describes a faint sensory impression, such as a taste, scent, color, or warmth. While sukoshi indicates a small degree, honnori conveys a subtle sensory quality. Common expressions include honnori amai (subtly sweet), honnori kaoru (to have a faint scent), and honnori akai (faintly red). In the example, A asks kore, donna aji? without explicitly identifying the object, which is understood from the immediate situation. B directly describes the perceived taste without identifying the object again."
+  },
+  {
     "date": "2026.12.23",
     "date-history": [20261223],
     "day": "Wed",
