@@ -265,13 +265,14 @@
       if (entry) return entry;
     }
 
+    const date = today();
+    const available = data.filter((entry) => entry.date <= date);
+
     if (mode === "random") {
-      return data[Math.floor(Math.random() * data.length)];
+      return available[Math.floor(Math.random() * available.length)];
     }
 
-    const date = today();
-
-    return data.filter((entry) => entry.date <= date).sort((a, b) => b.date.localeCompare(a.date))[0];
+    return available.sort((a, b) => b.date.localeCompare(a.date))[0];
   }
 
   function renderText(target, text) {
