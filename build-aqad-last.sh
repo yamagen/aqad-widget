@@ -32,7 +32,10 @@ jq --argjson first "$first" --argjson last "$last" '
     | select((.number | tonumber) >= $first and (.number | tonumber) <= $last)
   ]
   | sort_by(.number | tonumber)
-' aqad.json | jq -r --rawfile cover_png "$cover_png" -f aqad-book-html-license.jq >"build/${out}.html"
+' aqad.json | jq -r \
+  --rawfile cover_png "$cover_png" \
+  --slurpfile strokes kanji-strokes.json \
+  -f aqad-book-html-license.jq >"build/${out}.html"
 
 echo "Building ${out}.pdf"
 

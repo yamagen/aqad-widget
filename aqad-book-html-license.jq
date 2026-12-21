@@ -282,6 +282,49 @@ li {
   object-fit: contain;
 }
 
+.kanji-index {
+  break-before: page;
+  column-count: 2;
+  column-gap: 8mm;
+  font-size: 0.85em;
+  counter-reset: kanji;
+}
+
+.kanji-index-row {
+  margin-bottom: 0;
+  line-height: 1.2;
+  break-inside: avoid;
+  counter-increment: kanji;
+}
+
+.kanji-index-row::before {
+  content: counter(kanji);
+  display: inline-block;
+  width: 8mm;
+  margin-right: 2mm;
+  text-align: right;
+  font-size: 0.8em;
+  color: #777;
+}
+
+.kanji-index h1,
+.kanji-index > p {
+  column-span: all;
+}
+
+.stroke-heading {
+  font-size: 1em;
+  margin: 0.6em 0 0.2em;
+  border-bottom: 0.5pt solid #aaa;
+  break-after: avoid;
+}
+
+.kanji-index-char {
+  display: inline-block;
+  width: 8mm;
+  font-size: 1.1em;
+}
+
 ruby { ruby-position: over; }
 rt { font-size: 0.46em; }
 
@@ -330,6 +373,58 @@ def cover($items):
   "<p class=\"author\">" + (author | htmlesc) + "</p>\n" +
   "</section>\n";
 
+def kanji_chars:
+  [scan("\\p{Han}")] | unique;
+
+def kanji_index($items):
+  [
+    $items[] |
+    . as $e |
+    ($e["example-ja"] // "" | kanji_chars) as $all |
+    ($e["example-ja"] // "" |
+      [scan("\\*([^*]+)\\*")[]] |
+      join("") | kanji_chars) as $targets |
+    $all[] as $k |
+    {
+      kanji: $k,
+      strokes: ($strokes[0][$k] // 999),
+      number: ($e.number | tonumber),
+      target: ($targets | index($k) != null)
+    }
+  ] |
+  group_by(.strokes) |
+  map(
+    .[0].strokes as $s |
+    "<h2 class=\"stroke-heading\">" +
+    (if $s == 999 then "Unknown"
+     elif $s == 1 then "1 stroke"
+     else ($s | tostring) + " strokes"
+     end) +
+    "</h2>\n" +
+    (group_by(.kanji) |
+      map(
+        .[0].kanji as $k |
+        "<div class=\"kanji-index-row\">" +
+        "<span class=\"kanji-index-char\">" + $k + "</span>" +
+        "<span>" +
+        (sort_by(.number) | map(
+          (.number | tostring) as $n |
+          if .target then
+            "<strong>" + $n + "</strong>"
+          else
+            $n
+          end
+        ) | join(", ")) +
+        "</span></div>\n"
+      ) | join(""))
+  ) |
+  "<section class=\"kanji-index\">\n" +
+  "<h1>Kanji Index</h1>\n" +
+  "<p>Arranged by stroke count. Bold indicates quiz targets.</p>\n" +
+  join("") +
+  "</section>\n";
+
+
 def colophon($items):
   "<section class=\"colophon\">\n" +
   "<h1>Colophon</h1>\n" +
@@ -354,6 +449,7 @@ items | map(select(type == "object" and .number != null)) | sort_by(.number | to
 "<body>\n" +
 cover($items) +
 ($items | map(item) | join("\n")) +
+kanji_index($items) +
 colophon($items) +
 "\n</body>\n" +
 "</html>\n"

@@ -199,6 +199,49 @@ li {
   object-fit: contain;
 }
 
+.kanji-index {
+  break-before: page;
+  column-count: 2;
+  column-gap: 8mm;
+  font-size: 0.85em;
+  counter-reset: kanji;
+}
+
+.kanji-index-row {
+  margin-bottom: 0;
+  line-height: 1.2;
+  break-inside: avoid;
+  counter-increment: kanji;
+}
+
+.kanji-index-row::before {
+  content: counter(kanji);
+  display: inline-block;
+  width: 8mm;
+  margin-right: 2mm;
+  text-align: right;
+  font-size: 0.8em;
+  color: #777;
+}
+
+.kanji-index h1,
+.kanji-index > p {
+  column-span: all;
+}
+
+.stroke-heading {
+  font-size: 1em;
+  margin: 0.6em 0 0.2em;
+  border-bottom: 0.5pt solid #aaa;
+  break-after: avoid;
+}
+
+.kanji-index-char {
+  display: inline-block;
+  width: 8mm;
+  font-size: 1.1em;
+}
+
 ruby { ruby-position: over; }
 rt { font-size: 0.46em; }
 
@@ -584,6 +627,44 @@ rt { font-size: 0.46em; }
 </section>
 </main>
 </article>
+<section class="kanji-index">
+<h1>Kanji Index</h1>
+<p>Arranged by stroke count. Bold indicates quiz targets.</p>
+<h2 class="stroke-heading">2 strokes</h2>
+<div class="kanji-index-row"><span class="kanji-index-char">二</span><span><strong>1</strong></span></div>
+<h2 class="stroke-heading">4 strokes</h2>
+<div class="kanji-index-row"><span class="kanji-index-char">今</span><span>13</span></div>
+<div class="kanji-index-row"><span class="kanji-index-char">日</span><span>6</span></div>
+<h2 class="stroke-heading">5 strokes</h2>
+<div class="kanji-index-row"><span class="kanji-index-char">本</span><span>12, <strong>13</strong>, <strong>14</strong></span></div>
+<div class="kanji-index-row"><span class="kanji-index-char">目</span><span><strong>1</strong></span></div>
+<h2 class="stroke-heading">6 strokes</h2>
+<div class="kanji-index-row"><span class="kanji-index-char">回</span><span><strong>1</strong>, <strong>2</strong></span></div>
+<div class="kanji-index-row"><span class="kanji-index-char">年</span><span>13</span></div>
+<div class="kanji-index-row"><span class="kanji-index-char">当</span><span><strong>13</strong></span></div>
+<div class="kanji-index-row"><span class="kanji-index-char">行</span><span><strong>5</strong>, 6, 8, 9</span></div>
+<h2 class="stroke-heading">7 strokes</h2>
+<div class="kanji-index-row"><span class="kanji-index-char">何</span><span><strong>2</strong>, <strong>3</strong>, 10</span></div>
+<div class="kanji-index-row"><span class="kanji-index-char">売</span><span><strong>11</strong></span></div>
+<div class="kanji-index-row"><span class="kanji-index-char">来</span><span><strong>6</strong>, 7, <strong>8</strong></span></div>
+<div class="kanji-index-row"><span class="kanji-index-char">見</span><span><strong>7</strong></span></div>
+<h2 class="stroke-heading">8 strokes</h2>
+<div class="kanji-index-row"><span class="kanji-index-char">味</span><span>14</span></div>
+<div class="kanji-index-row"><span class="kanji-index-char">物</span><span><strong>9</strong>, <strong>10</strong>, <strong>14</strong></span></div>
+<div class="kanji-index-row"><span class="kanji-index-char">知</span><span>3, <strong>4</strong></span></div>
+<h2 class="stroke-heading">9 strokes</h2>
+<div class="kanji-index-row"><span class="kanji-index-char">前</span><span>11, <strong>12</strong>, 13</span></div>
+<h2 class="stroke-heading">12 strokes</h2>
+<div class="kanji-index-row"><span class="kanji-index-char">買</span><span>7, <strong>8</strong>, <strong>9</strong>, 10</span></div>
+<h2 class="stroke-heading">13 strokes</h2>
+<div class="kanji-index-row"><span class="kanji-index-char">違</span><span>14</span></div>
+<h2 class="stroke-heading">14 strokes</h2>
+<div class="kanji-index-row"><span class="kanji-index-char">駅</span><span>8, 11</span></div>
+<h2 class="stroke-heading">18 strokes</h2>
+<div class="kanji-index-row"><span class="kanji-index-char">曜</span><span>6</span></div>
+<h2 class="stroke-heading">19 strokes</h2>
+<div class="kanji-index-row"><span class="kanji-index-char">願</span><span>10</span></div>
+</section>
 <section class="colophon">
 <h1>Colophon</h1>
 <dl>
