@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026.12.25",
+    "date-history": [20261225],
+    "day": "Fri",
+    "number": 16,
+    "index": "dochirakatoiuto",
+    "title": "More on the Spicy Side",
+    "word-ja": "どちらかと(言:い)うと",
+    "kana-ja": "どちらかというと",
+    "roman-ja": "dochira ka to iu to",
+    "word-en": "if I had to choose; rather",
+    "example-ja": "A「これ、(甘:あま)いの？(辛:から)いの？」 B「うーん、*どちらかと(言:い)うと*(辛:から)いかな？」",
+    "example-roman": "A: Kore, amai no? Karai no? B: Uun, *dochira ka to iu to* karai kana?",
+    "example-en": "A: Is this sweet or spicy? B: Hmm, I'd say it's more on the spicy side",
+    "example-mp3": "mp3/0016.mp3",
+    "distractors": ["どちらにしても", "どちらかというより"],
+    "notes-ja": "「どちらかと言うと」は、二つの選択肢のうち、一方により近いという判断を表します。日本語では「するの？しないの？」のように、独立した疑問文を連続させることで、「それとも」を使わずに選択要求を形成できます。後続する疑問文の追加によって、先行する疑問文の機能も変わり得ます。Bの発話では、「うーん」「どちらかと言うと」「辛いかな？」と、判断の過程そのものが逐次的に言語化されています。話し言葉では「どっちかと言うと」もよく使われます。",
+    "notes-en": "Dochira ka to iu to indicates that something is closer to one of two alternatives. In spoken Japanese, successive independent questions, such as suru no? shinai no?, can form an alternative question without an explicit conjunction. Adding a question can change the function of the preceding question. B's response illustrates how a judgment is verbalized as it unfolds: uun, dochira ka to iu to, and karai kana? The casual form docchi ka to iu to is also common."
+  },
+  {
     "date": "2026.12.24",
     "date-history": [20261224],
     "day": "Thu",
