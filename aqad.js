@@ -97,6 +97,8 @@
 
       ruby rt {
         font-size: 0.55em;
+        position: relative;
+        top: -2px;
       }
 
       .spot {
@@ -367,6 +369,8 @@
       return;
     }
 
+    let kanaType = "H";
+
     const input = document.createElement("input");
 
     input.type = "text";
@@ -378,34 +382,100 @@
     input.autocapitalize = "off";
     input.spellcheck = false;
     input.placeholder = "Type in romaji and press Enter";
+    input.style.flex = "1";
+    input.style.minWidth = "0";
+
+    const toggle = document.createElement("button");
+
+    toggle.type = "button";
+    toggle.textContent = "H";
+    toggle.style.width = "2em";
+    toggle.style.flex = "0 0 2em";
+    toggle.style.padding = "0";
+    toggle.style.textAlign = "center";
+    toggle.style.fontWeight = "bold";
+    toggle.style.color = "blue";
+    toggle.style.cursor = "pointer";
+    toggle.setAttribute("aria-label", "Toggle hiragana and katakana");
+
+    function convertInput() {
+      const pos = input.selectionStart;
+      const before = window.roman2hiragana(input.value.slice(0, pos), kanaType);
+      const after = window.roman2hiragana(input.value.slice(pos), kanaType);
+
+      input.value = before + after;
+      input.setSelectionRange(before.length, before.length);
+    }
+
+    function toggleKana() {
+      if (input.readOnly) return;
+
+      convertInput();
+
+      const pos = input.selectionStart;
+
+      if (input.value.slice(0, pos).endsWith("n")) {
+        input.value = input.value.slice(0, pos - 1) + (kanaType === "H" ? "ん" : "ン") + input.value.slice(pos);
+        input.setSelectionRange(pos, pos);
+      }
+
+      kanaType = kanaType === "H" ? "K" : "H";
+      toggle.textContent = kanaType;
+      toggle.style.color = kanaType === "H" ? "blue" : "red";
+
+      input.focus();
+    }
+
+    toggle.addEventListener("click", toggleKana);
+
+    const row = document.createElement("div");
+
+    row.style.display = "flex";
+    row.style.gap = "0.3em";
+    row.style.alignItems = "stretch";
+    row.append(toggle, input);
 
     spot.textContent = "＿＿＿＿";
+
     const hint = document.createElement("div");
 
-    hint.textContent = "Please turn off your Japanese IME.";
+    hint.textContent = "IME off. Space or H/K to switch kana.";
+
     hint.style.fontSize = "0.85rem";
     hint.style.color = "#666";
 
-    root.querySelector(".quiz").replaceChildren(hint, input);
+    root.querySelector(".quiz").replaceChildren(hint, row);
+    feedback.style.marginLeft = `${toggle.getBoundingClientRect().width + parseFloat(getComputedStyle(row).columnGap)}px`;
+    hint.style.marginLeft = feedback.style.marginLeft;
+    hint.style.paddingLeft = "8px";
 
     input.addEventListener("input", () => {
-      input.value = window.roman2hiragana(input.value, "H");
+      convertInput();
       feedback.replaceChildren();
     });
 
     input.addEventListener("keydown", (event) => {
-      if (event.key !== "Enter" || event.isComposing) {
+      if (event.isComposing) return;
+
+      if (event.key === " ") {
+        event.preventDefault();
+
+        if (!event.repeat) toggleKana();
+
         return;
       }
 
+      if (event.key !== "Enter") return;
+
       event.preventDefault();
 
-      input.value = window.roman2hiragana(input.value, "H").replace(/n$/, "ん");
+      input.value = window.roman2hiragana(input.value, kanaType).replace(/n$/, kanaType === "H" ? "ん" : "ン");
 
       const correct = checkStrings(input.value, entry["kana-ja"], feedback);
 
       if (correct) {
         input.readOnly = true;
+        toggle.disabled = true;
 
         renderText(ja, entry["example-ja"]);
 
@@ -443,6 +513,7 @@
 
     quiz.replaceChildren();
     feedback.replaceChildren();
+    feedback.style.marginLeft = "";
 
     const spot = ja.querySelector(".spot");
 
