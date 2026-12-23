@@ -1,12 +1,14 @@
 # AQAD/J Widget
 
-<img src="images/aqadSticker01.png" alt="AQAD/J mascot" width="100" align="right">
+<img src="images/aqadSticker01.png" alt="AQAD/J mascot" width="200" align="right">
 
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-green.svg)](LICENSE)
 [![Materials: CC BY-SA 4.0](https://img.shields.io/badge/Materials-CC%20BY--SA%204.0-blue.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 [![Data: JSON](https://img.shields.io/badge/Data-JSON-lightgrey.svg)](aqad.json)
 [![Build: jq](https://img.shields.io/badge/Build-jq-purple.svg)](https://jqlang.org/)
 [![PDF: Vivliostyle](https://img.shields.io/badge/PDF-Vivliostyle-orange.svg)](https://vivliostyle.org/)
+
+Last change: 2026/12/23-20:03:52.
 
 An embeddable widget for A Quiz A Day / Japanese (AQAD/J).
 
@@ -28,6 +30,8 @@ Insert the following line wherever you want the widget to appear on your webpage
 
 Displays today's Japanese quiz based on Japan Standard Time (JST).
 
+If no quiz is available for today, the most recent available quiz is displayed.
+
 ### Random Quiz
 
 ```html
@@ -35,6 +39,8 @@ Displays today's Japanese quiz based on Japan Standard Time (JST).
 ```
 
 Displays a randomly selected Japanese quiz each time the page is loaded.
+
+Only quizzes dated on or before the current date in Japan Standard Time are eligible for random selection.
 
 You can also use both widgets on the same webpage.
 
@@ -79,6 +85,41 @@ These levels are approximate, not official JLPT classifications.
 
 Audio recordings are available in all modes. Listening is optional.
 
+### Kana Input in Type Mode
+
+The built-in romaji-to-kana converter supports both hiragana and katakana.
+
+No Japanese input method editor (IME) is required.
+
+| Indicator | Input mode |
+| --------- | ---------- |
+| H (blue)  | Hiragana   |
+| K (red)   | Katakana   |
+
+- Turn off your system IME before typing.
+- Press Space or click the H/K button to switch between hiragana and katakana.
+- Switching modes does not change previously entered kana.
+- Press Enter to check your answer.
+- Revise individual characters and try again as needed.
+
+For example, to enter `ネットでかえるよ`:
+
+1. Switch to K mode and type `netto`.
+2. Switch to H mode and type `dekaeruyo`.
+3. Press Enter.
+
+The input field and character-level feedback use aligned, fixed-width character positions to help learners identify and revise individual errors.
+
+| Symbol | Feedback                                   |
+| ------ | ------------------------------------------ |
+| ○      | Correct character in the correct position  |
+| △      | Matching character in a different position |
+| ×      | Incorrect character                        |
+
+The distinction between hiragana and katakana is included in the assessment.
+
+Romanized Japanese and explanatory notes are revealed after a correct answer in Type mode.
+
 ## Pedagogical Principles
 
 ### Vocabulary, Not Kanji
@@ -109,6 +150,8 @@ By typing in romaji and receiving feedback in kana, learners practice representi
 
 Romaji is an input method. Kana is the representation to be learned.
 
+The ability to switch between hiragana and katakana also provides opportunities to learn how Japanese expressions are conventionally represented in writing.
+
 ### Incidental Learning by Design
 
 The target of a quiz does not have to be the target of learning.
@@ -135,6 +178,7 @@ Supporting learning does not require monitoring learners.
 ## Features
 
 - Today's quiz or a randomly selected quiz
+- Date-aware quiz selection based on JST
 - Optional JLPT-based kanji filtering
 - Three learning modes: Browse, Type, and Choice
 - Short Japanese conversations
@@ -142,7 +186,10 @@ Supporting learning does not require monitoring learners.
 - Romanized Japanese
 - English translations
 - Automatic romaji-to-kana conversion
-- Character-level feedback
+- Hiragana and katakana input switching
+- Keyboard and clickable H/K controls
+- Character-level feedback with ○, △, and ×
+- Aligned input and feedback positions
 - Unlimited attempts
 - Randomized answer choices
 - MP3 audio recordings of conversations
@@ -164,7 +211,7 @@ No API key, account registration, database, external JavaScript library, or serv
 
 ## Data Source
 
-### A Quiz A Day / Japanese (AQAD/J).
+### A Quiz A Day / Japanese (AQAD/J)
 
 - Repository: https://github.com/yamagen/aqad-widget
 - JSON: https://yamagen.github.io/aqad-widget/aqad.json
@@ -177,7 +224,7 @@ No manual data updates are required on the host website.
 
 ### Kanji JLPT Level Data
 
-- kanji-jlpt.json uses the non-null jlpt_new values from David Gouveia's Kanji Data (https://github.com/davidluzgouveia/kanji-data/blob/00fd7079c3890f430759536f91aa5e854ec0ca4f/kanji.json), which credits Jonathan Waller's JLPT Resources for the level estimates.
+- `kanji-jlpt.json` uses the non-null `jlpt_new` values from David Gouveia's [Kanji Data](https://github.com/davidluzgouveia/kanji-data/blob/00fd7079c3890f430759536f91aa5e854ec0ca4f/kanji.json), which credits Jonathan Waller's JLPT Resources for the level estimates.
 
 ### Audio
 
@@ -221,17 +268,76 @@ For example, the first complete volume is generated as:
 The books are designed for reading Japanese through short conversations,
 rather than memorizing individual kanji.
 
+### Kanji Index
+
+The books include a kanji index organized by stroke count.
+
+The index covers kanji appearing in the conversations, including those outside the quiz targets.
+
+Entry numbers printed in bold indicate occurrences in the target expressions. Other entry numbers indicate occurrences elsewhere in the conversations.
+
+An introductory guide explains how to count kanji strokes.
+
+A stroke is a unit of writing movement, not a geometric line segment.
+
+Stroke counting is a means of finding kanji, not a learning objective in itself.
+
+The index provides another way to revisit words and expressions in meaningful contexts.
+
+### Preservation and Distribution
+
 The books contain no audio links or playback controls and are independent
 of online audio services. Audio resources are maintained separately.
+
 The HTML and PDF books are intended for long-term preservation and
 distribution through Zenodo.
 
+## The AQAD/J Mascot
+
+<img src="images/aqadSticker01.png" alt="AQAD/J Reptile" width="150" align="right">
+
+The AQAD/J mascot is a blue reptile wearing headphones, reading, writing, and learning with a computer.
+
+The idea of the reptile originated from **SpRep**, an abbreviation of Spaced Repetition.
+
+The mascot represents the enjoyment of encountering, practicing, and rediscovering Japanese through everyday learning.
+
+AQAD/J shares its reptile motif with its sister project, AEAD/J, whose pink reptile speaks into a microphone.
+
+Together, they represent complementary aspects of language learning: encountering language and using language.
+
+## Future Development: SpRep
+
+SpRep is a planned open, privacy-preserving spaced repetition mechanism for language learning.
+
+Its central question is:
+
+**Which item should the learner encounter next?**
+
+The proposed design includes:
+
+- Learner-owned learning history
+- Browser-local storage
+- Timestamped learning events
+- History-based selection of learning items
+- JSON export and import
+- No centralized collection of individual learning histories
+
+The learning mechanism is intended to remain independent of the learning materials and reusable across different educational widgets.
+
+**Open algorithms, private learning.**
+
+SpRep is currently in the design stage and has not yet been implemented.
+
 ## Related Project
+
+<img src="images/aeadSticker02.png" alt="AEAD/J mascot" width="150" align="right">
 
 An Expression A Day / Japanese (AEAD/J).
 
 - Repository: https://github.com/yamagen/aeadj
 - Widget: https://yamagen.github.io/aead-widget/
+- Widget repository: https://github.com/yamagen/aead-widget
 - Search: https://aead-search.onrender.com/
 
 ## Author
