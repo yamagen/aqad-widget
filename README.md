@@ -296,13 +296,15 @@ distribution through Zenodo.
 
 <img src="images/aqadSticker01.png" alt="AQAD/J Reptile" width="150" align="right">
 
-The AQAD/J mascot is a blue reptile wearing headphones, reading, writing, and learning with a computer.
+The AQAD/J mascot, **Repo-chan**, is a blue reptile wearing headphones, reading, writing, and learning with a computer.
+
+Repa-chan and Repo-chan were named on December 24, 2026.
 
 The idea of the reptile originated from **SpRep**, an abbreviation of Spaced Repetition.
 
 The mascot represents the enjoyment of encountering, practicing, and rediscovering Japanese through everyday learning.
 
-AQAD/J shares its reptile motif with its sister project, AEAD/J, whose pink reptile speaks into a microphone.
+AQAD/J shares its reptile motif with its sister project, AEAD/J, whose pink reptile, **Repa-chan**, speaks into a microphone.
 
 Together, they represent complementary aspects of language learning: encountering language and using language.
 
