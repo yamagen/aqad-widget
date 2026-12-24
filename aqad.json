@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026.12.28",
+    "date-history": [20261228],
+    "day": "Mon",
+    "number": 19,
+    "index": "nondahougaiiyo",
+    "title": "You'd Better Take It",
+    "word-ja": "(飲:の)んだ(方:ほう)がいいよ",
+    "kana-ja": "のんだほうがいいよ",
+    "roman-ja": "nonda hou ga ii yo",
+    "word-en": "you'd better take it",
+    "example-ja": "A「(頭:あたま)がちょっとね」 B「じゃ、(薬:くすり)、*(飲:の)んだ(方:ほう)がいいよ*」",
+    "example-roman": "A: Atama ga chotto ne B: Ja, kusuri, *nonda hou ga ii yo*",
+    "example-en": "A: I've got a bit of a headache. B: Then you should take some medicine",
+    "distractors": ["(飲:の)まなくてもいいよ", "(飲:の)んでもいいよ"],
+    "example-mp3": "mp3/0019.mp3",
+    "notes-en": "The pattern -ta hou ga ii expresses advice, not a past action. The particle o after kusuri is omitted in casual conversation.",
+    "notes-ja": "「〜た方がいい」は過去の行為ではなく、助言を表す。日常会話では「薬」の後の助詞「を」が省略される。"
+  },
+  {
     "date": "2026.12.27",
     "date-history": [20261227],
     "day": "Sun",
