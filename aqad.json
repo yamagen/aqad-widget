@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026.12.29",
+    "date-history": [20261229],
+    "day": "Tue",
+    "number": 20,
+    "index": "taberukara",
+    "title": "I'll Eat Something",
+    "word-ja": "(食:た)べるから",
+    "kana-ja": "たべるから",
+    "roman-ja": "taberu kara",
+    "word-en": "I'll eat, so don't worry",
+    "example-ja": "A「(朝御飯:あさごはん)は？」 B「いや、どこかで(何:なに)か(買:か)って*(食:た)べるから*」",
+    "example-roman": "A: Asagohan wa? B: Iya, dokoka de nanika katte *taberu kara*",
+    "example-en": "A: What about breakfast? B: No, I'll grab something to eat somewhere",
+    "distractors": ["(食:た)べたから", "(食:た)べたいから"],
+    "example-mp3": "mp3/0020.mp3",
+    "notes-en": "Sentence-final kara can reassure the listener without stating the consequence explicitly, such as 'You don't need to prepare anything for me.'",
+    "notes-ja": "文末の「から」は、「用意しなくてもいいよ」などの帰結を明示せずに、相手を安心させる働きを持つ。"
+  },
+  {
     "date": "2026.12.28",
     "date-history": [20261228],
     "day": "Mon",
