@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026.12.30",
+    "date-history": [20261230],
+    "day": "Wed",
+    "number": 21,
+    "index": "chottonemuidake",
+    "title": "Just a Little Sleepy",
+    "word-ja": "ちょっと(眠:ねむ)いだけ",
+    "kana-ja": "ちょっとねむいだけ",
+    "roman-ja": "chotto nemui dake",
+    "word-en": "just a little sleepy",
+    "example-ja": "A「(元気:げんき)ないねぇ」 B「いや、(朝:あさ)は*ちょっと(眠:ねむ)いだけ*」",
+    "example-roman": "A: Genki nai nee B: Iya, asa wa *chotto nemui dake*",
+    "example-en": "A: You seem a little down B: No, I'm just a little sleepy in the morning",
+    "distractors": ["ちょっと(眠:ねむ)りたい", "ちょっと(眠:ねむ)くなった"],
+    "example-mp3": "mp3/0021.mp3",
+    "notes-en": "The combination of chotto and dake minimizes the problem and reassures the listener.",
+    "notes-ja": "「ちょっと」と「だけ」を組み合わせて、たいした問題ではないことを伝え、相手を安心させる。"
+  },
+  {
     "date": "2026.12.29",
     "date-history": [20261229],
     "day": "Tue",
