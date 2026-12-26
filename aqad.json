@@ -1,5 +1,24 @@
 [
   {
+    "date": "2027.01.03",
+    "date-history": [20270103],
+    "day": "Sun",
+    "number": 25,
+    "index": "hitotsuzutsu",
+    "title": "One Each",
+    "word-ja": "ひとつずつ",
+    "kana-ja": "ひとつずつ",
+    "roman-ja": "hitotsu zutsu",
+    "word-en": "one each",
+    "example-ja": "A「(明日:あす)の(授業:じゅぎょう)は」 B「うん、(午前:ごぜん)と(午後:ごご)に*ひとつずつ*」",
+    "example-roman": "A: Asu no jugyou wa B: Un, gozen to gogo ni *hitotsu zutsu*",
+    "example-en": "A: What about your classes tomorrow? B: Yeah, one in the morning and one in the afternoon",
+    "distractors": ["ひとつだけ", "ふたつずつ"],
+    "example-mp3": "mp3/0025.mp3",
+    "notes-en": "Gozen means before noon (a.m.), and gogo means after noon (p.m.). Zutsu distributes the same quantity across different times, people, or groups.",
+    "notes-ja": "「午前」は正午より前、「午後」は正午以降を指す。「ずつ」は、時間帯、人、グループなどに同じ数量を割り当てる働きを持つ。"
+  },
+  {
     "date": "2027.01.02",
     "date-history": [20270102],
     "day": "Sat",
