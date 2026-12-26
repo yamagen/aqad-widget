@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026.12.31",
+    "date-history": [20261231],
+    "day": "Thu",
+    "number": 22,
+    "index": "chottone",
+    "title": "The Morning Is a Bit...",
+    "word-ja": "ちょっとね",
+    "kana-ja": "ちょっとね",
+    "roman-ja": "chotto ne",
+    "word-en": "well, it's a bit...",
+    "example-ja": "A「(明日:あす)の(予定:よてい)は」 B「うーん、(朝:あさ)は*ちょっとね*」",
+    "example-roman": "A: Asu no yotei wa B: Uun, asa wa *chotto ne*",
+    "example-en": "A: What's your schedule like tomorrow? B: Hmm, the morning is a bit...",
+    "distractors": ["ちょっとだけ", "ちょっとなら"],
+    "example-mp3": "mp3/0022.mp3",
+    "notes-en": "Chotto ne can suggest a difficulty without explicitly stating what the difficulty is.",
+    "notes-ja": "「ちょっとね」は、具体的な事情を述べずに、都合の悪さをほのめかすことができる。"
+  },
+  {
     "date": "2026.12.30",
     "date-history": [20261230],
     "day": "Wed",
