@@ -1,5 +1,24 @@
 [
   {
+    "date": "2027.01.04",
+    "date-history": [20270104],
+    "day": "Mon",
+    "number": 26,
+    "index": "furana itte",
+    "title": "It Says It Won't Rain",
+    "word-ja": "(降:ふ)らないって",
+    "kana-ja": "ふらないって",
+    "roman-ja": "furanai tte",
+    "word-en": "it says it won't rain",
+    "example-ja": "A「(今日:きょう)、(雨:あめ)、どうかな？」 B「いや、ネットでは*(降:ふ)らないって*」",
+    "example-roman": "A: Kyou, ame, dou kana? B: Iya, netto de wa *furanai tte*",
+    "example-en": "A: Think it'll rain today? B: No, it says online that it won't rain",
+    "distractors": ["(降:ふ)らないかな", "(降:ふ)らないよね"],
+    "example-mp3": "mp3/0026.mp3",
+    "notes-en": "Netto de wa limits the information to what is reported online. Sentence-final tte conveys reported information rather than the speaker's own judgment.",
+    "notes-ja": "「ネットでは」は情報源を限定する。文末の「って」は、自分自身の判断ではなく、他から得た情報を伝える。"
+  },
+  {
     "date": "2027.01.03",
     "date-history": [20270103],
     "day": "Sun",
