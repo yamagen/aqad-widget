@@ -1,5 +1,27 @@
 [
   {
+    "date": "2027.01.05",
+    "date-history": [20270105],
+    "day": "Tue",
+    "number": 27,
+    "index": "getsumoku",
+    "title": "Mondays and Thursdays",
+    "word-ja": "(月木:げつもく)",
+    "kana-ja": "げつもく",
+    "roman-ja": "getsumoku",
+    "word-en": "Mondays and Thursdays",
+    "example-ja": "A「ねぇ、いつ(行:い)ってんの、(練習:れんしゅう)」 B「あ、*(月木:げつもく)*」 A「じゃ、(水曜日:すいようび)にさ、(アルバイト:あるばいと)してよ」",
+    "example-roman": "A: Nee, itsu itten no, renshuu? B: A, getsumoku. A: Ja, suiyoubi ni sa, arubaito shite yo",
+    "example-en": "A: Hey, when do you go to practice? B: Oh, Mondays and Thursdays. A: Then, can you work on Wednesday?",
+    "type-quiz-ja-q": "げつもく",
+    "type-model-ja": "月木",
+    "type-kana": "げつもく",
+    "example-mp3": "mp3/0027.mp3",
+    "distractors": ["(月水:げつすい)", "(火木:かもく)"],
+    "notes-en": "In everyday conversation, days of the week are often shortened to a single kanji reading, such as getsu, moku and sui. Multiple days can be mentioned together without a conjunction. Renshuu: practice or training; arubaito: part-time job or part-time work.",
+    "notes-ja": "日常会話では曜日を「月」「木」「水」のように短く言うことが多く、複数の曜日も接続詞を使わずに「月木」のように並べて言う。練習：スポーツなどのトレーニング、アルバイト：パートタイムの仕事。"
+  },
+  {
     "date": "2027.01.04",
     "date-history": [20270104],
     "day": "Mon",
