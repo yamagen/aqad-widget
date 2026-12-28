@@ -8,7 +8,7 @@
 [![Build: jq](https://img.shields.io/badge/Build-jq-purple.svg)](https://jqlang.org/)
 [![PDF: Vivliostyle](https://img.shields.io/badge/PDF-Vivliostyle-orange.svg)](https://vivliostyle.org/)
 
-Last change: 2026/12/23-20:03:52.
+Last change: 2026/12/28-13:19:07.
 
 An embeddable widget for A Quiz A Day / Japanese (AQAD/J).
 
@@ -161,6 +161,22 @@ Learners may retain any part of the language they encounter, not necessarily the
 The pedagogical intention belongs to the designer; the immediate task belongs to the learner.
 
 The aim is not to complete lexical knowledge before language use, but to enable further learning through language use.
+
+### Orderless Learning
+
+Language learning does not require a predetermined sequence of learning items.
+
+In everyday life, learners encounter words and expressions through conversations, videos, reading, and other activities. These encounters do not necessarily follow a grammatical syllabus or a predefined order of difficulty.
+
+Orderless Learning is an approach that supports learning through encounters and repeated encounters without imposing a fixed learning sequence.
+
+The numbers assigned to learning items serve as identifiers, not as instructions for the order of learning. Learners can start anywhere, skip items, revisit familiar expressions, or explore unfamiliar ones. They do not need to remember where they left off.
+
+Nor do learners need to complete a learning resource before engaging with authentic language. Watching a video, participating in a conversation, and using a learning resource are all part of the same learning process.
+
+The role of a learning resource is to enrich these experiences rather than to prescribe a path that learners must follow.
+
+**Design opportunities for encounters, not a prescribed order of learning.**
 
 ### The Right to Learn Privately
 

@@ -89,8 +89,9 @@
 
       .footer {
         display: flex;
-        justify-content: space-between;
+        justify-content: flex-start;
         align-items: center;
+        gap: 8px;
         margin-top: 16px;
         font-size: 0.85em;
       }
@@ -208,6 +209,8 @@
         <button class="browse-button">Browse</button>
         <button class="type-button">Type</button>
         <button class="choice-button">Choice</button>
+        <button class="speaker"
+                aria-label="Play conversation">🔊</button>
       </div>
 
       <div class="ja"></div>
@@ -218,12 +221,9 @@
       <div class="notes"></div>
 
       <div class="footer">
-        <a href="${base.href}"
-           target="_blank"
-           rel="noopener">[AQAD/J]</a>
-
-        <button class="speaker"
-                aria-label="Play conversation">🔊</button>
+        <a href="${base.href}" target="_blank" rel="noopener">[AQAD/J]</a>
+        <a class="html-link" target="_blank" rel="noopener">[html]</a>
+        <a class="index-link" target="_blank" rel="noopener">[index]</a>
       </div>
     </div>
   `;
@@ -581,7 +581,13 @@
     root.querySelector(".number").textContent = `AQAD/J No.${entry.number}`;
 
     root.querySelector(".date").textContent = entry.date;
+    const number = Number(entry.number);
+    const first = Math.floor((number - 1) / 100) * 100 + 1;
+    const last = first + 99;
+    const pad = (n) => String(n).padStart(3, "0");
 
+    root.querySelector(".html-link").href = new URL(`build/AQAD-${pad(first)}-${pad(last)}.html?number=${number}`, base).href;
+    root.querySelector(".index-link").href = new URL("build/index.html", base).href;
     renderText(root.querySelector(".ja"), entry["example-ja"]);
 
     renderText(root.querySelector(".roman"), entry["example-roman"]);

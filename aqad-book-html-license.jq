@@ -555,5 +555,6 @@ cover($items) +
 kanji_index_guide +
 kanji_index($items) +
 colophon($items) +
+"<script>\nwindow.addEventListener(\"load\", function () {\n  const number = new URLSearchParams(window.location.search).get(\"number\");\n  if (number && /^[1-9][0-9]*$/.test(number)) {\n    const entry = document.getElementById(\"aqad-\" + number);\n    if (entry) entry.scrollIntoView({ block: \"start\" });\n  }\n});\n</script>\n" +
 "\n</body>\n" +
 "</html>\n"

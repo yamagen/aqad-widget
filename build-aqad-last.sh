@@ -15,8 +15,9 @@ fi
 
 first=$((((max - 1) / 100) * 100 + 1))
 last="$max"
+end=$((first + 99))
 
-out=$(printf "AQAD-%03d-%03d" "$first" "$last")
+out=$(printf "AQAD-%03d-%03d" "$first" "$end")
 
 echo "Building ${out}.html"
 
@@ -44,6 +45,7 @@ npx --offline @vivliostyle/cli build "build/${out}.html" \
   -o "build/${out}.pdf" \
   --timeout 900
 
+./make-index.sh
 cp "build/${out}.pdf" AQAD-latest.pdf
 
 echo "Done: build/${out}.html"

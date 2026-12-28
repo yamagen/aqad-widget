@@ -1110,6 +1110,15 @@ not a learning objective in itself.</em></p>
 <dt>License</dt><dd>Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)<br>https://creativecommons.org/licenses/by-sa/4.0/</dd>
 </dl>
 </section>
+<script>
+window.addEventListener("load", function () {
+  const number = new URLSearchParams(window.location.search).get("number");
+  if (number && /^[1-9][0-9]*$/.test(number)) {
+    const entry = document.getElementById("aqad-" + number);
+    if (entry) entry.scrollIntoView({ block: "start" });
+  }
+});
+</script>
 
 </body>
 </html>
