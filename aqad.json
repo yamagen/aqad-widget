@@ -1,5 +1,24 @@
 [
   {
+    "date": "2027.01.07",
+    "date-history": [20270107],
+    "day": "Thu",
+    "number": 29,
+    "index": "tabetekichatta",
+    "title": "I've Already Eaten",
+    "word-ja": "(食:た)べて(来:き)ちゃった",
+    "kana-ja": "たべてきちゃった",
+    "roman-ja": "tabete kichatta",
+    "word-en": "I've already eaten before coming here",
+    "example-ja": "A「お(腹:なか)、すいてない？」 B「ああ、ごめん、*(食:た)べて(来:き)ちゃった*」",
+    "example-roman": "A: Onaka, suitenai? B: Aa, gomen, tabete kichatta",
+    "example-en": "A: Aren't you hungry? B: Oh, sorry, I've already eaten",
+    "example-mp3": "mp3/0029.mp3",
+    "distractors": ["(食:た)べて(来:き)たかった", "(食:た)べて(来:こ)なかった"],
+    "notes-en": "Onaka ga suku: to get hungry; tabete kuru: to eat before coming here; kichatta is a casual contraction of kite shimatta, expressing a completed action and, in this context, a slight sense of regret",
+    "notes-ja": "「お腹がすく」は空腹になること、「食べて来る」はここに来る前に食事をすること、「来ちゃった」は「来てしまった」の口語形で、ここでは相手への軽い申し訳なさを伴う"
+  },
+  {
     "date": "2027.01.06",
     "date-history": [20270106],
     "day": "Wed",
