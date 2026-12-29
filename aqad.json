@@ -1,5 +1,24 @@
 [
   {
+    "date": "2027.01.08",
+    "date-history": [20270108],
+    "day": "Fri",
+    "number": 30,
+    "index": "onakaippai",
+    "title": "I'm Full",
+    "word-ja": "お(腹:なか)いっぱい",
+    "kana-ja": "おなかいっぱい",
+    "roman-ja": "onaka ippai",
+    "word-en": "I'm full",
+    "example-ja": "A「おかわり、どう？」 B「うん、ありがと。もう、*お(腹:なか)いっぱい*」",
+    "example-roman": "A: Okawari, dou? B: Un, arigato. Mou, onaka ippai",
+    "example-en": "A: Would you like some more? B: Thanks, I'm already full",
+    "example-mp3": "mp3/0030.mp3",
+    "distractors": ["お(腹:なか)ぺこぺこ", "お(腹:なか)すいた"],
+    "notes-en": "Okawari: another serving of food or drink; arigato: a casual form of arigatou; mou: already; onaka ippai: to be full after eating. In this context, saying that you are full is a natural way to decline an offer of more food",
+    "notes-ja": "「おかわり」は食べ物や飲み物をもう一度もらうこと、「ありがと」は「ありがとう」のくだけた形、「お腹いっぱい」は十分に食べて満腹であること、ここではおかわりの申し出を断る働きをしている"
+  },
+  {
     "date": "2027.01.07",
     "date-history": [20270107],
     "day": "Thu",
