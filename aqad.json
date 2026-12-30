@@ -1,5 +1,24 @@
 [
   {
+    "date": "2027.01.09",
+    "date-history": [20270109],
+    "day": "Sat",
+    "number": 31,
+    "index": "sanposhitekuruyo",
+    "title": "I'll Go for a Walk",
+    "word-ja": "(散歩:さんぽ)して(来:く)るよ",
+    "kana-ja": "さんぽしてくるよ",
+    "roman-ja": "sanpo shite kuru yo",
+    "word-en": "I'll go for a walk and come back",
+    "example-ja": "A「ずっと、(仕事:しごと)してるね」 B「そうね。ちょっと、*(散歩:さんぽ)して(来:く)るよ*」",
+    "example-roman": "A: Zutto, shigoto shiteru. B: Sou ne. Chotto, sanpo shite kuru yo",
+    "example-en": "A: You've been working all this time. B: Yeah. I'll go for a short walk",
+    "example-mp3": "mp3/0031.mp3",
+    "distractors": ["(散歩:さんぽ)して(来:き)たよ", "(散歩:さんぽ)しているよ"],
+    "notes-en": "Zutto: all this time, continuously; shigoto: work; sanpo: a walk or stroll; shiteru is a casual contraction of shite iru; shite kuru indicates going somewhere to do something and then returning; chotto suggests a short time in this context",
+    "notes-ja": "「ずっと」はある状態が続いていること、「散歩」は気分転換などのために歩くこと、「してる」は「している」の口語形、「して来る」は何かをして元の場所に戻ること、ここでの「ちょっと」は短い時間を表す"
+  },
+  {
     "date": "2027.01.08",
     "date-history": [20270108],
     "day": "Fri",
