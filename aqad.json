@@ -1,5 +1,24 @@
 [
   {
+    "date": "2027.01.10",
+    "date-history": [20270110],
+    "day": "Sun",
+    "number": 32,
+    "index": "notteku",
+    "title": "Want a Ride?",
+    "word-ja": "(乗:の)ってく",
+    "kana-ja": "のってく",
+    "roman-ja": "notteku",
+    "word-en": "Want a ride?",
+    "example-ja": "A「ねぇ、(車:くるま)、*(乗:の)ってく*？」 B「うん、ありがと」",
+    "example-roman": "A: Nee, kuruma, notteku? B: Un, arigato",
+    "example-en": "A: Hey, want a ride? B: Yeah, thanks",
+    "example-mp3": "mp3/0032.mp3",
+    "distractors": ["(乗:の)ってる", "(乗:の)ってきた"],
+    "notes-en": "Kuruma: car; noru: to ride or get on; notteku is a casual contraction of notte iku, meaning to go somewhere by riding in a vehicle; arigato: a casual form of arigatou. In this context, notteku? is an offer of a ride",
+    "notes-ja": "「乗ってく」は「乗って行く」の口語形、「ありがと」は「ありがとう」のくだけた形、ここでは「乗ってく？」が車に乗せていこうかという申し出になっている"
+  },
+  {
     "date": "2027.01.09",
     "date-history": [20270109],
     "day": "Sat",
