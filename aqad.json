@@ -1,5 +1,24 @@
 [
   {
+    "date": "2027.01.11",
+    "date-history": [20270111],
+    "day": "Mon",
+    "number": 33,
+    "index": "niten aine",
+    "title": "Doesn't Sound Like Him",
+    "word-ja": "(似:に)てないね",
+    "kana-ja": "にてないね",
+    "roman-ja": "nite nai ne",
+    "word-en": "Doesn't sound like him",
+    "example-ja": "A「(ボク:ぼく)、(ドラ:どら)えもん」 B「ものまね？あんまり、*(似:に)てないね*」",
+    "example-roman": "A: Boku, Doraemon. B: Monomane? Anmari, nite nai ne",
+    "example-en": "A: I'm Doraemon. B: An impression? Doesn't sound much like him",
+    "example-mp3": "mp3/0033.mp3",
+    "distractors": ["(似:に)てるね", "(似:に)てたね"],
+    "notes-en": "Boku: I or me; monomane: imitation or impression; anmari: not very much when used with a negative expression; nite nai is a casual contraction of nite inai, meaning not to resemble someone or something.",
+    "notes-ja": "「ものまね」は人の声や動作などをまねること、「あんまり」は「あまり」の口語形で、否定表現とともに使われることが多い、「似てない」は「似ていない」の口語形"
+  },
+  {
     "date": "2027.01.10",
     "date-history": [20270110],
     "day": "Sun",
@@ -15,7 +34,7 @@
     "example-en": "A: Hey, want a ride? B: Yeah, thanks",
     "example-mp3": "mp3/0032.mp3",
     "distractors": ["(乗:の)ってる", "(乗:の)ってきた"],
-    "notes-en": "Kuruma: car; noru: to ride or get on; notteku is a casual contraction of notte iku, meaning to go somewhere by riding in a vehicle; arigato: a casual form of arigatou. In this context, notteku? is an offer of a ride",
+    "notes-en": "Kuruma: car; noru: to ride or get on; notteku is a casual contraction of notte iku, meaning to go somewhere by riding in a vehicle; arigato: a casual form of arigatou. In this context, notteku? is an offer of a ride.",
     "notes-ja": "「乗ってく」は「乗って行く」の口語形、「ありがと」は「ありがとう」のくだけた形、ここでは「乗ってく？」が車に乗せていこうかという申し出になっている"
   },
   {
