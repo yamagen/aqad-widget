@@ -1,5 +1,24 @@
 [
   {
+    "date": "2027.01.12",
+    "date-history": [20270112],
+    "day": "Tue",
+    "number": 34,
+    "index": "daijoubu",
+    "title": "That's Fine",
+    "word-ja": "(大丈夫:だいじょうぶ)",
+    "kana-ja": "だいじょうぶ",
+    "roman-ja": "daijoubu",
+    "word-en": "That's fine",
+    "example-ja": "A「(多:おお)いかな？ちょうどいい？」 B「ああ、*(大丈夫:だいじょうぶ)*、これでいい」",
+    "example-roman": "A: Ooi kana? Choudo ii? B: Aa, daijoubu, kore de ii.",
+    "example-en": "A: Is that too much? Is that about right? B: Oh, that's fine. This is good.",
+    "example-mp3": "mp3/0034.mp3",
+    "distractors": ["(多:おお)くない", "(少:すく)ない"],
+    "notes-en": "Ooi: a lot or much; kana: I wonder; choudo ii: just right; kore de ii: this is fine as it is. Daijoubu is used here to indicate that the amount is acceptable and no adjustment is needed.",
+    "notes-ja": "「多いかな」は量が多いかどうかを気にする表現、「ちょうどいい」は多すぎず少なすぎないこと、「これでいい」は現状で問題がないこと、ここでの「大丈夫」は量を調整する必要がないことを伝える表現"
+  },
+  {
     "date": "2027.01.11",
     "date-history": [20270111],
     "day": "Mon",
