@@ -1,5 +1,24 @@
 [
   {
+    "date": "2027.01.14",
+    "date-history": [20270114],
+    "day": "Thu",
+    "number": 36,
+    "index": "ekikaraaruite",
+    "title": "On Foot from the Station",
+    "word-ja": "(駅:えき)から(歩:ある)いて",
+    "kana-ja": "えきからあるいて",
+    "roman-ja": "eki kara aruite",
+    "word-en": "On foot from the station",
+    "example-ja": "A「(大学:だいがく)って(近:ちか)いの？」 B「うん、*(駅:えき)から(歩:ある)いて*、3(分:ぷん)」",
+    "example-roman": "A: Daigaku tte chikai no? B: Un, eki kara aruite, sanpun.",
+    "example-en": "A: Is the university nearby? B: Yeah, three minutes on foot from the station.",
+    "example-mp3": "mp3/0036.mp3",
+    "distractors": ["(家:いえ)から(歩:ある)いて", "(駅:えき)から(走:はし)って"],
+    "notes-en": "Daigaku: university; tte: a conversational topic marker; chikai: near; aruite: on foot; sanpun: three minutes. Aruite, the te-form of aruku (to walk), indicates the means of travel here. Interestingly, the speaker simply ends the utterance with the duration, without adding a verb such as kakaru (to take time). This is quite natural in everyday conversation.",
+    "notes-ja": "「って」は話題を提示する口語表現、「歩いて」は動詞「歩く」のて形で、ここでは移動手段を表している、興味深いことに、発話の最後に「かかる」のような動詞を付けず、所要時間だけで発話を終えている、日常会話ではごく自然な言い方"
+  },
+  {
     "date": "2027.01.13",
     "date-history": [20270113],
     "day": "Wed",
