@@ -1,5 +1,24 @@
 [
   {
+    "date": "2027.01.13",
+    "date-history": [20270113],
+    "day": "Wed",
+    "number": 35,
+    "index": "sukunakattara",
+    "title": "If It's Not Enough",
+    "word-ja": "(少:すく)なかったら",
+    "kana-ja": "すくなかったら",
+    "roman-ja": "sukunakattara",
+    "word-en": "If it's not enough",
+    "example-ja": "A「*(少:すく)なかったら*、(言:い)ってよ」 B「うん、ありがと」",
+    "example-roman": "A: Sukunakattara, itte yo. B: Un, arigato.",
+    "example-en": "A: Let me know if it's not enough. B: Yeah, thanks.",
+    "example-mp3": "mp3/0035.mp3",
+    "distractors": ["(多:おお)かったら", "(足:た)りなかったら"],
+    "notes-en": "Sukunai: little or not much; itte yo: let me know. Sukunakattara is formed by adding ra to sukunakatta, the past form of sukunai. Interestingly, although the past form is used, the speaker is not talking about the past. The same pattern is commonly used in everyday conversation, as in samukattara (if it's cold), takakattara (if it's expensive), and nemukattara (if you're sleepy). The past form does not always refer to past time.",
+    "notes-ja": "「少なかったら」は形容詞「少ない」の過去形「少なかった」に「ら」を付けた形、興味深いことに、過去形を使っているのに過去のことを話しているわけではない、「寒かったら」「高かったら」「眠かったら」など、日常会話ではこのような形がよく使われる、過去形は必ずしも過去の時間を表すわけではない"
+  },
+  {
     "date": "2027.01.12",
     "date-history": [20270112],
     "day": "Tue",
