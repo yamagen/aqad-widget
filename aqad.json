@@ -1,5 +1,24 @@
 [
   {
+    "date": "2027.01.16",
+    "date-history": [20270116],
+    "day": "Sat",
+    "number": 38,
+    "index": "honsuuganakute",
+    "title": "Buses Don't Run Very Often",
+    "word-ja": "(本数:ほんすう)がなくて",
+    "kana-ja": "ほんすうがなくて",
+    "roman-ja": "honsuu ga nakute",
+    "word-en": "There aren't many buses",
+    "example-ja": "A「(バス:ばす)はないの？」 B「あるけど、*(本数:ほんすう)がなくて*」",
+    "example-roman": "A: Basu wa nai no? B: Aru kedo, honsuu ga nakute.",
+    "example-en": "A: Isn't there a bus? B: There is, but buses don't run very often.",
+    "example-mp3": "mp3/0038.mp3",
+    "distractors": ["(時間:じかん)がなくて", "(本数:ほんすう)が(多:おお)くて"],
+    "notes-en": "Basu: bus; aru kedo: there is, but; honsuu: the number of scheduled services; nakute: the te-form of nai. Bus and train services are counted using the counter hon: ippon (one service), nihon (two services), sanbon (three services). Interestingly, honsuu ga nai does not mean that there are no buses at all, but that there are very few services. The speaker ends the utterance with nakute, leaving the listener to infer why taking the bus is inconvenient. This is quite natural in everyday conversation.",
+    "notes-ja": "「本数」はここではバスの運行便数を表す、バスや電車の運行便は「一本（いっぽん）」「二本（にほん）」「三本（さんぼん）」のように「本」で数える、興味深いことに「本数がない」はバスが全くないという意味ではなく、運行便数が少ないという意味、「なくて」で発話を終え、バスを利用するのが不便であることは相手の推論に委ねている、日常会話ではごく自然な言い方"
+  },
+  {
     "date": "2027.01.15",
     "date-history": [20270115],
     "day": "Fri",
