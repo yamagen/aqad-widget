@@ -1,5 +1,24 @@
 [
   {
+    "date": "2027.01.15",
+    "date-history": [20270115],
+    "day": "Fri",
+    "number": 37,
+    "index": "chottotookute",
+    "title": "It's a Bit Far",
+    "word-ja": "ちょっと(遠:とお)くて",
+    "kana-ja": "ちょっととおくて",
+    "roman-ja": "chotto tookute",
+    "word-en": "It's a bit far",
+    "example-ja": "A「じゃ、(駅:えき)までは？」 B「それが、*ちょっと(遠:とお)くて*、(歩:ある)いて20(分:ぷん)」",
+    "example-roman": "A: Ja, eki made wa? B: Sore ga, chotto tookute, aruite nijuppun.",
+    "example-en": "A: Then, how far is it to the station? B: Well, it's a bit far, a twenty-minute walk.",
+    "example-mp3": "mp3/0037.mp3",
+    "distractors": ["ちょっと(近:ちか)くて", "ちょっと(長:なが)くて"],
+    "notes-en": "Ja: then; made: as far as or to; sore ga: well, actually, used to introduce an unexpected or somewhat unfavorable situation. Tookute is the te-form of the adjective tooi (far). Here, the speaker first gives a subjective assessment of the distance and then provides a specific walking time. Chotto softens the negative assessment.",
+    "notes-ja": "「じゃ」は前の話を受けて次の話に進む表現、「それが」は相手の予想とは異なる事情や、あまり好ましくない事情を切り出す表現、「遠くて」は形容詞「遠い」のて形、ここでは距離についての主観的な評価を述べてから、具体的な所要時間を付け加えている、「ちょっと」は否定的な評価をやわらげる働きをしている"
+  },
+  {
     "date": "2027.01.14",
     "date-history": [20270114],
     "day": "Thu",
